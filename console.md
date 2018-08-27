@@ -4,13 +4,13 @@ The useful utilities for console application. You can use the library for your c
 
 # Import
 
-Install the package from [NuGet](https://www.nuget.org/packages/Trivial.Console) to your project.
+This library is based on .Net Standard 2.0.
+
+You can install the package from [NuGet](https://www.nuget.org/packages/Trivial.Console) to your project by following way. Or clone this repository to build and add the reference to your project.
 
 ```sh
-PM > Install-Package Trivial.Console -Version 0.2.1 
+PM > Install-Package Trivial.Console
 ```
-
-Or clone this repository to build and add the reference to your project.
 
 Then add following namespace to your code file to use.
 
