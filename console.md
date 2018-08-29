@@ -1,10 +1,10 @@
 # Trivial.Console
 
-The useful utilities for console application. You can use the library for your console application to parse the arguments, write the selection, dispatch verbs, etc.
+The useful utilities for console application. You can use the library free for your console application to parse the arguments, write the selection, dispatch verbs, etc.
 
 # Import
 
-This library is based on .Net Standard 2.0 and is free to reference to your project.
+This library is based on .Net Standard 2.0.
 
 You can install the package from [NuGet](https://www.nuget.org/packages/Trivial.Console) to your project by following way.
 
@@ -27,7 +27,7 @@ using Trivial.Console;
 - [Line](#Line) You can write a temporary line to the standard output stream and write another to replace it.
 - [Selection](#Selection) You can write a selection to the standard output stream so that use can use arrow key and other keys to select the item.
 
-# Arguments
+## Arguments
 
 You can parse a string array arguments or a string arguments to a readable object by programming.
 
@@ -58,7 +58,7 @@ Hello Kingcean Tuan
 abcdefg hijklmn
 ```
 
-# Verb
+## Verb
 
 If your application contains a set of functionality, you may need verbs to help you to build a more flexible console application. Each verb can has its own business logic. The arguments will be filled into the property with attribute `ArgumentAttribute`.
 
@@ -123,7 +123,7 @@ This is the verb handler 2. Step 1.
 This is the verb handler 2. Step 2.
 ```
 
-# Line
+## Line
 
 You can write a specified string value to the standard output stream and then change it. Following is a sample.
 
@@ -167,7 +167,7 @@ var Main(string[] args)
 }
 ```
 
-# Selection
+## Selection
 
 You can have a way to list a lot of items so that user can select one of them just by arrow key.
 
