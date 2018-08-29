@@ -4,13 +4,15 @@ The useful utilities for console application. You can use the library for your c
 
 # Import
 
-This library is based on .Net Standard 2.0.
+This library is based on .Net Standard 2.0 and is free to reference to your project.
 
-You can install the package from [NuGet](https://www.nuget.org/packages/Trivial.Console) to your project by following way. Or clone this repository to build and add the reference to your project.
+You can install the package from [NuGet](https://www.nuget.org/packages/Trivial.Console) to your project by following way.
 
 ```sh
 PM > Install-Package Trivial.Console
 ```
+
+Or you can also clone the repository to build and add the reference to your project.
 
 Then add following namespace to your code file to use.
 
@@ -18,50 +20,55 @@ Then add following namespace to your code file to use.
 using Trivial.Console;
 ```
 
-# Parse
+# Features
 
-You can parse the arguments which is in string array or just in string to a readable object by programming.
+- [Arguments](#Arguments) An instance provided a way to access values from the arguments.
+- [Verb](#Verb) You can integrate a number of functionality into a single console application.
+- [Line](#Line) You can write a temporary line to the standard output stream and write another to replace it.
+- [Selection](#Selection) You can write a selection to the standard output stream so that use can use arrow key and other keys to select the item.
+
+# Arguments
+
+You can parse a string array arguments or a string arguments to a readable object by programming.
 
 ```csharp
-// Suppose the arguments is:
-// a.exe --name Kingcean Tuan --say Hello
-
 void Main(string[] args)
 {
+    // Parse arguments from a string array.
     var arguments = new Arguments(args);
+
+    // You can get the value of each parameter by key (case-insensitive).
     Console.WriteLine("{0} {1}", arguments["say"], arguments["name"]);
 
-    // Console -> Hello Kingcean Tuan
+    // Parse arguments from a string.
+    var str = Console.ReadLine();
+    arguments = new Arguments(str);
+
+    // You can get the value by index.
+    Console.WriteLine("{0} {1}", arguments[1], arguments[0]);
 }
 ```
 
-It still work well when the arguments is from a string.
+Console:
 
-```csharp
-void Main(string[] args)
-{
-    var str = Console.ReadLine();
-
-    // Suppose the str is:
-    // hijklmn abcdefg
-
-    var arguments = new Arguments(str);
-    Console.WriteLine("{0} {1}", arguments[1], arguments[0]);
-
-    // Console -> abcdefg hijklmn
-}
+```sh
+> a.exe --name Kingcean Tuan --say Hello
+Hello Kingcean Tuan
+> hijklmn abcdefg
+abcdefg hijklmn
 ```
 
 # Verb
 
-If your application contains a set of functionalities, you may need verbs to help you to build a more flexible console application.
-Each verb can has its own business logic. The arguments will be filled into the property with attribute `ArgumentAttribute`.
+If your application contains a set of functionality, you may need verbs to help you to build a more flexible console application. Each verb can has its own business logic. The arguments will be filled into the property with attribute `ArgumentAttribute`.
 
 ```csharp
 class FirstVerb: Verb
 {
     [Argument("name")]
     public string Name { get; set; }
+
+    public bool HasName => HasParameter("name");
 
     public override string Description => "Test 1";
 
@@ -101,16 +108,19 @@ void Main(string[] args)
     dispatcher.Register<SecondVerb>("two");
 
     dispatcher.Process(args);
-
-    // a.exe one --name Test
-    // Console -> This is the verb handler 1.
-    // Console -> Name is Test.
-    // Console -> Name is Test.
-
-    // a.ext two
-    // Console -> This is the verb handler 2. Step 1.
-    // Console -> This is the verb handler 2. Step 2.
 }
+```
+
+Console:
+
+```sh
+> a.exe one --name Test
+This is the verb handler 1.
+Name is Test.
+Name is Test.
+> a.exe two
+This is the verb handler 2. Step 1.
+This is the verb handler 2. Step 2.
 ```
 
 # Line
@@ -157,7 +167,7 @@ var Main(string[] args)
 }
 ```
 
-# Select
+# Selection
 
 You can have a way to list a lot of items so that user can select one of them just by arrow key.
 
@@ -214,7 +224,7 @@ var Main(string[] args)
     // Write it to the standard output stream and wait for user selection.
     var result = LineUtilities.Select(col);
 
-	// You can get the result.
+    // You can get the result.
     Console.WriteLine("The result is {0}.", result.Value);
 }
 ```
