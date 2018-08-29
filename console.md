@@ -22,10 +22,10 @@ using Trivial.Console;
 
 # Features
 
-- [Arguments](#Arguments) An instance provided a way to access values from the arguments.
-- [Verb](#Verb) You can integrate a number of functionality into a single console application.
-- [Line](#Line) You can write a temporary line to the standard output stream and write another to replace it.
-- [Selection](#Selection) You can write a selection to the standard output stream so that use can use arrow key and other keys to select the item.
+- [Arguments](#arguments) An instance provided a way to access values from the arguments.
+- [Verb](#verb) You can integrate a number of functionality into a single console application.
+- [Line](#line) You can write a temporary line to the standard output stream and write another to replace it.
+- [Selection](#selection) You can write a selection to the standard output stream so that use can use arrow key and other keys to select the item.
 
 ## Arguments
 
@@ -218,7 +218,7 @@ var Main(string[] args)
 
     // Press ESC can cancel this selection.
     // But you can enable the manual way by set a manual question
-	// so that user can type the words directly.
+    // so that user can type the words directly.
     col.ManualQuestion = "Type: ";
 
     // Write it to the standard output stream and wait for user selection.
