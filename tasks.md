@@ -2,6 +2,8 @@
 
 You can create a task controller to manage when a handler shoud be raised.
 
+It is in `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
+
 ## Debounce
 
 Maybe a handler will be asked to process several times in a short time but you just want to process once at the last time because the previous ones are obsolete, e.g. real-time search. You can use following method to do so.
