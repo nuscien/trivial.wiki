@@ -12,11 +12,6 @@ PM > Install-Package Trivial
 
 Or you can also clone the repository to build and add the reference to your project.
 
-# Hit task
+# Features
 
-Add following namespace to your code file to use.
-
-```csharp
-using Trivial.Tasks;
-```
-
+- [Tasks](./tasks)
