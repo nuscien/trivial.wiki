@@ -1,0 +1,22 @@
+# Trivial
+
+## Import
+
+This library is based on .Net Standard 2.0.
+
+You can install the package from [NuGet](https://www.nuget.org/packages/Trivial) to your project by following way.
+
+```sh
+PM > Install-Package Trivial
+```
+
+Or you can also clone the repository to build and add the reference to your project.
+
+# Hit task
+
+Add following namespace to your code file to use.
+
+```csharp
+using Trivial.Tasks;
+```
+
