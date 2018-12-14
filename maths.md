@@ -2,7 +2,7 @@
 
 This library contains a lot of models for mathematics and spatial. It also contains some arithmetic functions. And symbols and numbers.
 
-They are in `Trivial.Maths` namespace of `Trivial.dll` [library](./core).
+In `Trivial.Maths` namespace of `Trivial.dll` [library](./core).
 
 ## Arithemtic
 
