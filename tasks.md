@@ -86,6 +86,7 @@ You can also create a customized retry policy.
 ```csharp
 var retryPolicy = new CustomizedRetryPolicy(retryRecord =>
 {
+    // This function need return the time span for waiting for retry; or null, to stop retry.
     return retryRecord.Length < 6 ? TimeSpan.FromSeconds(retryRecord.Length) : null;
 });
 // Same as following.
