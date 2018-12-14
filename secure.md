@@ -2,13 +2,14 @@
 
 Provides some helper functions and extension functions for symmetric algorithm, hash algorithm and `System.Secure.SecureString`. And contains some models for OAuth.
 
-It is in `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
+In `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
 
 ## Encrypt and hash
 
 You can encrypt a secret string or decrypt a cipher string by symmetric algorithm as following.
 
 ```csharp
+// Encryption Key and IV.
 var key = ...;
 var iv = ...;
 
@@ -18,7 +19,7 @@ var cipher = SymmetricExtension.Encrypt(Aes.Create, original, key, iv);
 var back = SymmetricExtension.Decrypt(Aes.Create, cipher, key, iv); // back == original
 ```
 
-And hash sample is here.
+And the hash sample is here.
 
 ```csharp
 var original = "The string to hash";
@@ -41,7 +42,8 @@ And if you use a `SecureString` to store the password, and you will get a helper
 ```csharp
 var password = "123456".ToSecure();
 
-// You need pass the arguments with the new password, optional old password and optional confirm new password.
+// You need pass the arguments with the new password,
+// optional old password and optional confirm new password.
 password.Set("654321", "123456", "654321");
 ```
 
@@ -52,4 +54,4 @@ You can use following additional models for OAuth and app key.
 - `AccessTokenResponse` The access token.
 - `AppAccessingKey` The app key.
 
-And you can implement the `OpenIdTokenClient` abstract class for OAuth client.
+And you can also implement the `OpenIdTokenClient` abstract class for OAuth client.
