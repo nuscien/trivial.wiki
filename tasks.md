@@ -56,3 +56,17 @@ var task = HitTask.Times(() => {
 // Somewhere to raise.
 task.ProcessAsync();
 ```
+
+# Retry policy
+
+You can set up a task and a retry policy so that the task will process and retry automatically expected when it fails.
+
+```csharp
+var linearRetryPolicy = new LinearRetryPolicy(3, TimeSpan.FromSeconds(10));
+
+// Following task will throw an InvalidOperationException but it will retry 3 times with 10s interval.
+linearRetryPolicy.ProcessAsync(() =>
+{
+    throw new InvalidOperationException();
+}, typeof(InvalidOperationException));
+```
