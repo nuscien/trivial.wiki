@@ -2,9 +2,13 @@
 
 Provides the utilities for file and stream.
 
-It is in `Trivial.IO` namespace of `Trivial.dll` [library](./core).
+In `Trivial.IO` namespace of `Trivial.dll` [library](./core).
 
 ## File and directory
+
+Provide the helper functions and extension functions for file and directory.
+
+### Directory copy
 
 You can copy a directory by following way.
 
@@ -13,12 +17,16 @@ var folder = new DirectoryInfo(@"C:\Temp");
 var newFolder = await folder.CopyToAsync("C:\Temp2");
 ```
 
+### Special path
+
 You can get the path which is in a special folder.
 
 ```csharp
 var msoDir = FileExtension.GetLocalDir(@"%ProgramFiles%\Microsoft Office");
 var explorerFile = FileExtension.GetLocalFile(@"%windir%\explorer.exe");
 ```
+
+### File size string
 
 You can get a string for the file size.
 
