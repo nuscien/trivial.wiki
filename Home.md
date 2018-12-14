@@ -1,4 +1,10 @@
 # Trivial libraries
 
-- [Trivial](./core)
-- [Trivial.Console](./console)
+## [Trivial](./core)
+
+- [Task and retry policy](./tasks)
+- [Maths and numbers](./maths)
+- [Web](./web)
+- [Secure](./secure)
+
+## [Trivial.Console](./console)
