@@ -2,7 +2,7 @@
 
 You can create a task controller to manage when a handler shoud be raised.
 
-It is in `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
+In `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
 
 ## Debounce
 
@@ -60,7 +60,7 @@ task.ProcessAsync();
 
 You can set up a task and a retry policy so that the task will process and retry automatically expected when it fails.
 
-It is in `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
+In `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
 
 ## Linear retry policy
 
