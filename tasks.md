@@ -6,7 +6,7 @@ It is in `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
 
 ## Debounce
 
-Maybe a handler will be asked to process several times in a short time but you just want to process once at the last time because the previous ones are obsolete, e.g. real-time search. You can use following method to do so.
+Maybe a handler will be asked to process several times in a short time but you just want to process once at the last time because the previous ones are obsolete. A sample scenario is real-time search. You can use following method to do so.
 
 ```csharp
 var task = HitTask.Debound(() => {
@@ -45,8 +45,7 @@ task.ProcessAsync();
 
 ## Times
 
-A handler to process for the specific times only and it will be reset after a while, e.g. double click.
-
+A handler to process for the specific times only and it will be reset after a while. A sample scenario is double click.
 
 ```csharp
 var task = HitTask.Times(() => {
