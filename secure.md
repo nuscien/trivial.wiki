@@ -23,8 +23,8 @@ And the hash sample is here.
 
 ```csharp
 var original = "The string to hash";
-var sha256 = HashExtension.GetHash(SHA256.Create, original);
-var isVerified = HashExtension.VerifyHash(SHA256.Create, original, sha256); // true
+var sha256 = HashExtension.ComputeHashString(SHA256.Create, original);
+var isVerified = HashExtension.Verify(SHA256.Create, original, sha256); // true
 ```
 
 ## Secure string
