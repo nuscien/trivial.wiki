@@ -1,8 +1,8 @@
-# Web
+# Network
 
-Provides web utilities.
+Provides network utilities.
 
-In `Trivial.Web` namespace of `Trivial.dll` [library](./core).
+In `Trivial.Net` namespace of `Trivial.dll` [library](./core).
 
 ## HTTP client
 
@@ -12,3 +12,7 @@ Now you can write to a specific file or serialize as a specific type directly fr
 - `SerializeJsonAsync` Serialize as a specific type by JSON.
 - `SerializeXmlAsync` Serialize as a specific type by XML.
 - `SerializeAsync` Serialize as a specific type by a given serializer.
+
+## HTTP URI
+
+You can create an HTTP URI instance by `HttpUri` to set the properties and convert from/to URI object.
