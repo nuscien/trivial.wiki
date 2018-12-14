@@ -9,7 +9,7 @@ It is in `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
 Maybe a handler will be asked to process several times in a short time but you just want to process once at the last time because the previous ones are obsolete, e.g. real-time search. You can use following method to do so.
 
 ```csharp
-var task = HitTask.debound(() => {
+var task = HitTask.Debound(() => {
     // Do something...
 }, TimeSpan.FromMilliseconds(200));
 
@@ -22,7 +22,7 @@ task.ProcessAsync();
 A handler to be frozen for a while after it has processed.
 
 ```csharp
-var task = HitTask.throttle(() => {
+var task = HitTask.Throttle(() => {
     // Do something...
 }, TimeSpan.FromMilliseconds(10000));
 
@@ -35,7 +35,7 @@ task.ProcessAsync();
 A handler to process for the specific times and it will be reset after a while.
 
 ```csharp
-var task = HitTask.multiple(() => {
+var task = HitTask.Multiple(() => {
     // Do something...
 }, 10, null, TimeSpan.FromMilliseconds(200));
 
@@ -49,7 +49,7 @@ A handler to process for the specific times only and it will be reset after a wh
 
 
 ```csharp
-var task = HitTask.times(() => {
+var task = HitTask.Times(() => {
     // Do something...
 }, 2, 2, TimeSpan.FromMilliseconds(200));
 
