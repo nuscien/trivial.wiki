@@ -1,10 +1,14 @@
-# Hit task
+# Tasks
 
-You can create a task controller to manage when a handler shoud be raised.
+Contains task, task controller and retry policy.
 
 In `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
 
-## Debounce
+## Hit task
+
+You can create a task controller to manage when a handler shoud be raised.
+
+### Debounce
 
 Maybe a handler will be asked to process several times in a short time but you just want to process once at the last time because the previous ones are obsolete. A sample scenario is real-time search. You can use following method to do so.
 
@@ -17,7 +21,7 @@ var task = HitTask.Debound(() => {
 task.ProcessAsync();
 ```
 
-## Throttle
+### Throttle
 
 A handler to be frozen for a while after it has processed.
 
@@ -30,7 +34,7 @@ var task = HitTask.Throttle(() => {
 task.ProcessAsync();
 ```
 
-## Multiple
+### Multiple
 
 A handler to process for the specific times and it will be reset after a while.
 
@@ -43,7 +47,7 @@ var task = HitTask.Multiple(() => {
 task.ProcessAsync();
 ```
 
-## Times
+### Times
 
 A handler to process for the specific times only and it will be reset after a while. A sample scenario is double click.
 
@@ -56,13 +60,13 @@ var task = HitTask.Times(() => {
 task.ProcessAsync();
 ```
 
-# Retry policy
+## Retry policy
 
 You can set up a task and a retry policy so that the task will process and retry automatically expected when it fails.
 
 In `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
 
-## Linear retry policy
+### Linear retry policy
 
 You can create a retry policy to process the specific handler within the specific times with the specific time span between two processing.
 
@@ -78,7 +82,7 @@ var proccessResult = retryPolicy.ProcessAsync(() =>
 
 If you want to create a retry policy that the waiting time increases per processing, you can set the 3rd argument in the constructor for the time span of the increment.
 
-## Customized retry policy
+### Customized retry policy
 
 You can also create a customized retry policy.
 
