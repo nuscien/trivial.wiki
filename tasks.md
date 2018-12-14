@@ -61,6 +61,10 @@ task.ProcessAsync();
 
 You can set up a task and a retry policy so that the task will process and retry automatically expected when it fails.
 
+It is in `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
+
+## Retry policy
+
 ```csharp
 var linearRetryPolicy = new LinearRetryPolicy(3, TimeSpan.FromSeconds(10));
 
