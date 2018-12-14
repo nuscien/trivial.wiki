@@ -71,11 +71,13 @@ You can create a retry policy to process the specific handler within the specifi
 var retryPolicy = new LinearRetryPolicy(3, TimeSpan.FromSeconds(10));
 
 // So following task will throw an InvalidOperationException but it will retry 3 times with 10s interval.
-retryPolicy.ProcessAsync(() =>
+var proccessResult = retryPolicy.ProcessAsync(() =>
 {
     throw new InvalidOperationException();
 }, typeof(InvalidOperationException));
 ```
+
+If you want to create a retry policy that the waiting time increases per processing, you can set the 3rd argument in the constructor for the time span of the increment.
 
 ## Customized retry policy
 
@@ -84,6 +86,8 @@ You can also create a customized retry policy.
 ```csharp
 var retryPolicy = new CustomizedRetryPolicy(retryRecord =>
 {
-    return retryRecord.Length < 6 ? TimeSpan.FromSeconds(retryRecord.Length + 1) : null;
+    return retryRecord.Length < 6 ? TimeSpan.FromSeconds(retryRecord.Length) : null;
 });
+// Same as following.
+// var retryPolicy = new LinearRetryPolicy(5, 0, TimeSpan.FromSeconds(1));
 ```
