@@ -2,7 +2,7 @@
 
 - [Task and retry policy](./tasks)
 - [Maths and numbers](./maths)
-- [Net](./net)
+- [Network](./net)
 - [Secure](./secure)
 - [File and stream](./io)
 
