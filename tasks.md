@@ -63,14 +63,27 @@ You can set up a task and a retry policy so that the task will process and retry
 
 It is in `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
 
-## Retry policy
+## Linear retry policy
+
+You can create a retry policy to process the specific handler within the specific times with the specific time span between two processing.
 
 ```csharp
-var linearRetryPolicy = new LinearRetryPolicy(3, TimeSpan.FromSeconds(10));
+var retryPolicy = new LinearRetryPolicy(3, TimeSpan.FromSeconds(10));
 
-// Following task will throw an InvalidOperationException but it will retry 3 times with 10s interval.
-linearRetryPolicy.ProcessAsync(() =>
+// So following task will throw an InvalidOperationException but it will retry 3 times with 10s interval.
+retryPolicy.ProcessAsync(() =>
 {
     throw new InvalidOperationException();
 }, typeof(InvalidOperationException));
+```
+
+## Customized retry policy
+
+You can also create a customized retry policy.
+
+```csharp
+var retryPolicy = new CustomizedRetryPolicy(retryRecord =>
+{
+    return retryRecord.Length < 6 ? TimeSpan.FromSeconds(retryRecord.Length + 1) : null;
+});
 ```
