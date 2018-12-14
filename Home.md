@@ -1,11 +1,6 @@
 # Trivial libraries
 
-## [Trivial](./core)
+- [Trivial](./core)
+- [Trivial.Console](./console)
 
-- [Task and retry policy](./tasks)
-- [Maths and numbers](./maths)
-- [Web](./web)
-- [Secure](./secure)
-- [File and stream](./io)
-
-## [Trivial.Console](./console)
+You can click or tap the link in the right menu side.
