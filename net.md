@@ -19,12 +19,15 @@ You can create an HTTP URI instance by `HttpUri` to set the properties and conve
 
 ```csharp
 var url = "https://dotnet.microsoft.com/learn?q=abcd&from=#welcome";
-var uri = HttpUri.Parse(url);
+var httpUri = HttpUri.Parse(url);
 
 // httpUri.IsSecure == true
 // httpUri.Host == "dotnet.microsoft.com"
 // httpUri.Query.ToString() == "q=abcd&from="
 // httpUri.Path == "/learn"
 // httpUri.Hash == "#welcome"
+
+// httpUri.ToString() == url
 // ((Uri)httpUri).ToString() == url
+// (HttpUri)(new Uri(url)) == httpUri
 ```
