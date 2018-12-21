@@ -28,6 +28,13 @@ var a = Arithmetic.Factorial(20); // 2432902008176640000
 var b = Arithmetic.FactorialApproximate(100); // 9.33262154439442e+157
 ```
 
+The greatest common divisor and the least common multiple.
+
+```csharp
+var c = Arithmetic.Gcd(192, 128); // 64
+var d = Arithmetic.Lcm(192, 128); // 384
+```
+
 ## Numbers
 
 You can get some number symbols in string by the constants fields of the `NumberSymbols` class and the `BooleanSymbols` class. And You can get the Roman number in `RomanNumber.Uppercase` static property (and `RomanNumber.Lowercase` for lowercase).
