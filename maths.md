@@ -74,9 +74,13 @@ ChineseNumber.SimplifiedUppercase.ToString(12345);
 
 ## Models
 
-- `NullableValueSimpleInterval<T>` Interval, such as [20, 100).
-- `PolarPoint` The point in polar coordinates.
-- `TwoDimensionalPoint` The point in 2D coordinates.
-- `ThreeDimensionalPoint` The point in 3D coordinates.
-- `FourDimensionalPoint` The point in spacetime coordinates.
+You can use following models directly.
+
 - `Angle` Angle.
+- `NullableValueSimpleInterval<T>` Interval, such as [20, 100).
+- `OneDimensionalPoint` The point in 1D (line) coordinates.
+- `TwoDimensionalPoint` The point in 2D (plane) coordinates.
+- `ThreeDimensionalPoint` The point in 3D (stereoscophic) coordinates.
+- `FourDimensionalPoint` The point in 4D (spacetime) coordinates.
+- `PolarPoint` The point in polar coordinates.
+
