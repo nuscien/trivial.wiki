@@ -6,4 +6,8 @@ In `Trivial.Geography` namespace of `Trivial.dll` [library](./core).
 
 ## Geolocation
 
-You can use `Geolocation` class for geolocation information.
+You can use following models directly for your business.
+
+- `Geolocation`
+- `Latitude`
+- `Longitude`
