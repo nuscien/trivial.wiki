@@ -5,5 +5,6 @@
 - [Network](./net)
 - [Secure](./secure)
 - [File and stream](./io)
+- [Geography](./geo)
 
 ## [Trivial.Console](./console)
