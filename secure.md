@@ -47,7 +47,7 @@ var password = "123456".ToSecure();
 password.Set("654321", "123456", "654321");
 ```
 
-## Authentication models
+## Authentication
 
 You can use following additional models for OAuth and app key.
 
@@ -65,6 +65,7 @@ public class WnsTokenResolver : TokenResolver
     {
     }
 
+    // Implement the method to fill properties in the web client instance.
     protected override void PrepareWebClient(JsonHttpClient<TokenInfo> webClient, AppAccessingKey appInfo)
     {
         if (webClient.Uri != null) return;
