@@ -51,7 +51,30 @@ password.Set("654321", "123456", "654321");
 
 You can use following additional models for OAuth and app key.
 
-- `AccessTokenResponse` The access token.
-- `AppAccessingKey` The app key.
+- `TokenInfo` The access token and other properties.
+- `AppAccessingKey` The app identifier and secret key.
 
 And you can also implement the `OpenIdTokenClient` abstract class for OAuth client.
+
+For 3rd party token resolver, you can just implement abstract class `TokenResolver` for maintain the token by calling its `GetAsync()` member method. Following is a sample for Windows Push Notification Service.
+
+```csharp
+public class WnsTokenResolver : TokenResolver
+{
+    public TokenResolver(AppAccessingKey appKey): base(appKey)
+    {
+    }
+
+    protected override void PrepareWebClient(JsonHttpClient<TokenInfo> webClient, AppAccessingKey appInfo)
+    {
+        if (webClient.Uri != null) return;
+        webClient.Method = HttpMethod.Post;
+        webClient.Uri = new Uri("https://login.live.com/accesstoken.srf");
+        webClient.Headers.Add("Content-Type", "application/x-www-form-urlencoded");
+        webClient.RequestContent = new StringContent(string.Format(
+            "grant_type=client_credentials&client_id={0}&client_secret={1}&scope=notify.windows.com",
+            HttpUtility.UrlEncode(appInfo.Id),
+            HttpUtility.UrlEncode(appInfo.Key.ToString())));
+    }
+}
+```
