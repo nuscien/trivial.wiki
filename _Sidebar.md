@@ -3,7 +3,7 @@
 - [Task and retry policy](./tasks)
 - [Maths and numbers](./maths)
 - [Network](./net)
-- [Secure](./secure)
+- [Security](./security)
 - [File and stream](./io)
 - [Geography](./geo)
 
