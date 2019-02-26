@@ -1,8 +1,8 @@
-# Secure
+# Security
 
-Provides some helper functions and extension functions for symmetric algorithm, hash algorithm and `System.Secure.SecureString`. And contains some models for OAuth.
+Provides some helper functions and extension functions for symmetric algorithm, hash algorithm and `System.Security.SecureString`. And contains some models and client for OAuth.
 
-In `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
+In `Trivial.Security` namespace of `Trivial.dll` [library](./core).
 
 ## Encrypt and hash
 
@@ -65,9 +65,14 @@ public class WnsTokenResolver : TokenResolver
     {
     }
 
+    public TokenResolver(string appId, string appSecretKey): base(appId, appSecretKey)
+    {
+    }
+
     // Implement the method to fill properties in the web client instance.
     protected override JsonHttpClient<TokenInfo> CreateWebClient(SecureString appSecretKey)
     {
+        var webClient = base.CreateWebClient(appSecretKey);
         if (webClient.Uri != null) return webClient;
         webClient.Method = HttpMethod.Post;
         webClient.Uri = new Uri("https://login.live.com/accesstoken.srf");
