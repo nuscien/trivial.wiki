@@ -90,7 +90,7 @@ var retryPolicy = new CustomizedRetryPolicy(retryRecord =>
     // This function need return the time span for waiting for retry; or null, to stop retry.
     return retryRecord.Length < 6 ? TimeSpan.FromSeconds(retryRecord.Length) : null;
 });
-// Of course, it is as same as following.
+// This example is as same as following.
 // var retryPolicy = new LinearRetryPolicy(5, 0, TimeSpan.FromSeconds(1));
 ```
 
