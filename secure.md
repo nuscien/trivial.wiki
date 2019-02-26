@@ -66,16 +66,16 @@ public class WnsTokenResolver : TokenResolver
     }
 
     // Implement the method to fill properties in the web client instance.
-    protected override void PrepareWebClient(JsonHttpClient<TokenInfo> webClient, AppAccessingKey appInfo)
+    protected override JsonHttpClient<TokenInfo> CreateWebClient(SecureString appSecretKey)
     {
-        if (webClient.Uri != null) return;
+        if (webClient.Uri != null) return webClient;
         webClient.Method = HttpMethod.Post;
         webClient.Uri = new Uri("https://login.live.com/accesstoken.srf");
-        webClient.Headers.Add("Content-Type", "application/x-www-form-urlencoded");
-        webClient.RequestContent = new StringContent(string.Format(
-            "grant_type=client_credentials&client_id={0}&client_secret={1}&scope=notify.windows.com",
-            HttpUtility.UrlEncode(appInfo.Id),
-            HttpUtility.UrlEncode(appInfo.Key.ToString())));
+        webClient.RequestContent = new StringContent(
+            $"grant_type=client_credentials&client_id={HttpUtility.UrlEncode(AppId)}&client_secret={HttpUtility.UrlEncode(appSecretKey.ToString())}&scope=notify.windows.com",
+            Encoding.UTF8,
+            "application/x-www-form-urlencoded");
+        return webClient;
     }
 }
 ```
