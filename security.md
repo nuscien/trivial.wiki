@@ -54,7 +54,7 @@ You can use following additional models for OAuth and app key.
 - `TokenInfo` The access token and other properties.
 - `AppAccessingKey` The app identifier and secret key.
 
-You can also implement the `OpenIdTokenClient` abstract class for OAuth client to following cases.
+You can also implement the `OpenIdTokenClient` abstract class for OAuth client to following scenarios.
 
 - Validate a code and get its access token.
 - Refresh the access token.
