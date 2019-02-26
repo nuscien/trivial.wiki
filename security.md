@@ -54,9 +54,12 @@ You can use following additional models for OAuth and app key.
 - `TokenInfo` The access token and other properties.
 - `AppAccessingKey` The app identifier and secret key.
 
-And you can also implement the `OpenIdTokenClient` abstract class for OAuth client.
+You can also implement the `OpenIdTokenClient` abstract class for OAuth client to following cases.
 
-For 3rd party token resolver, you can just implement abstract class `TokenResolver` for maintain the token by calling its `GetAsync()` member method. Following is a sample for Windows Push Notification Service.
+- Validate a code and get its access token.
+- Refresh the access token.
+
+For the 3rd party token resolver, you can just implement abstract class `TokenResolver`, and get its access token by calling its `GetAsync()` member method. Following is a sample for Windows Push Notification Service.
 
 ```csharp
 public class WnsTokenResolver : TokenResolver
