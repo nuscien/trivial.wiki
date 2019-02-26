@@ -90,6 +90,35 @@ var retryPolicy = new CustomizedRetryPolicy(retryRecord =>
     // This function need return the time span for waiting for retry; or null, to stop retry.
     return retryRecord.Length < 6 ? TimeSpan.FromSeconds(retryRecord.Length) : null;
 });
-// Same as following.
+// Of course, it is as same as following.
 // var retryPolicy = new LinearRetryPolicy(5, 0, TimeSpan.FromSeconds(1));
 ```
+
+### Customized exception handler
+
+Since you may customize some exception handlers instead to set a list of exception type for catching, you can code like below. P.S.: You need use namespace `Trivial.Reflection` firstly.
+
+```csharp
+// Create an instance.
+var exceptionHanlder = new ExceptionHandler();
+
+// Register an exception type to catch without details check.
+exceptionHandler.Add<InvalidOperationException>();
+
+// Register a handler for an exception to catch.
+// The handler will indicate whether this exception need catch,
+// and return the exception if need throw,
+// even if the exception returned is not the one in parameter.
+exceptionHandler.Add<ArgumentException>(ex =>
+{
+    return ex.ParamName == "name" ? null : ex;
+});
+
+// Usage.
+var proccessResult = retryPolicy.ProcessAsync(() =>
+{
+    // Do something here.
+}, exceptionHandler.GetException);
+```
+
+It will catch the exception by these one by one like try-catch.
