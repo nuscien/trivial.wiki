@@ -22,8 +22,8 @@ var newFolder = await folder.CopyToAsync("C:\Temp2");
 You can get the path which is in a special folder.
 
 ```csharp
-var msoDir = FileExtension.GetLocalDir(@"%ProgramFiles%\Microsoft Office");
-var explorerFile = FileExtension.GetLocalFile(@"%windir%\explorer.exe");
+var msoDir = FileUtilities.GetLocalDir(@"%ProgramFiles%\Microsoft Office");
+var explorerFile = FileUtilities.GetLocalFile(@"%windir%\explorer.exe");
 ```
 
 ### File size string
@@ -31,7 +31,7 @@ var explorerFile = FileExtension.GetLocalFile(@"%windir%\explorer.exe");
 You can get a string for the file size.
 
 ```csharp
-var size = FileExtension.FileSize(12345); // 12.1KB
+var size = FileUtilities.FileSize(12345); // 12.1KB
 ```
 
 ## Stream
