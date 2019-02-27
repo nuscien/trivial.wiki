@@ -74,6 +74,10 @@ public class WnsTokenResolver : TokenResolver
     {
     }
 
+    public TokenResolver(string appId, SecureString appSecretKey): base(appId, appSecretKey)
+    {
+    }
+
     // Get the URI for resolving the access token.
     protected override Uri GetResolveUri(SecureString appSecretKey)
     {
@@ -87,7 +91,7 @@ public class WnsTokenResolver : TokenResolver
         if (webClient.Uri != null) return webClient;
         webClient.Method = HttpMethod.Post;
         webClient.RequestContent = new StringContent(
-            $"grant_type=client_credentials&client_id={HttpUtility.UrlEncode(AppId)}&client_secret={HttpUtility.UrlEncode(appSecretKey.ToString())}&scope=notify.windows.com",
+            $"grant_type=client_credentials&client_id={HttpUtility.UrlEncode(AppId)}&client_secret={HttpUtility.UrlEncode(appSecretKey.ToUnsecureString())}&scope=notify.windows.com",
             Encoding.UTF8,
             "application/x-www-form-urlencoded");
         return webClient;
