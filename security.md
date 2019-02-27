@@ -15,16 +15,16 @@ var iv = ...;
 
 // AES sample.
 var original = "Original secret string";
-var cipher = SymmetricExtension.Encrypt(Aes.Create, original, key, iv);
-var back = SymmetricExtension.Decrypt(Aes.Create, cipher, key, iv); // back == original
+var cipher = SymmetricUtilities.Encrypt(Aes.Create, original, key, iv);
+var back = SymmetricUtilities.Decrypt(Aes.Create, cipher, key, iv); // back == original
 ```
 
 And the hash sample is here.
 
 ```csharp
 var original = "The string to hash";
-var sha256 = HashExtension.ComputeHashString(SHA256.Create, original);
-var isVerified = HashExtension.Verify(SHA256.Create, original, sha256); // true
+var sha256 = HashUtilities.ComputeHashString(SHA256.Create, original);
+var isVerified = HashUtilities.Verify(SHA256.Create, original, sha256); // true
 ```
 
 ## Secure string
