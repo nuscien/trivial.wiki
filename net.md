@@ -4,7 +4,7 @@ Provides network utilities.
 
 In `Trivial.Net` namespace of `Trivial.dll` [library](./core).
 
-## HTTP client
+## HTTP client extensions
 
 Now you can write to a specific file or serialize as a specific type directly from a `System.Net.Http.HttpContent` by following extension method now.
 
@@ -30,4 +30,15 @@ var httpUri = HttpUri.Parse(url);
 // httpUri.ToString() == url
 // ((Uri)httpUri).ToString() == url
 // (HttpUri)(new Uri(url)) == httpUri
+```
+
+## JSON HTTP client
+
+Lots of web response body is based on JSON format so we provide an easy way to deserialize them.
+
+```
+// Suppose you have a class DataModel for response content.
+var webClient = new JsonHttpClient<DataModel>();
+var resp = webClient.SendAsync(new HttpRequestMessage(HttpMethod.Get, url));
+// resp is an instance of the DataModel class.
 ```
