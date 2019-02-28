@@ -4,7 +4,7 @@ Provides some helper functions and extension functions for text.
 
 In `Trivial.Text` namespace of `Trivial.dll` [library](./core).
 
-## String utility
+## String case
 
 You can convert a string to a specific case.
 
