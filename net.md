@@ -36,9 +36,11 @@ var httpUri = HttpUri.Parse(url);
 
 Lots of web response body is based on JSON format so we provide an easy way to deserialize them.
 
-```
-// Suppose you have a class DataModel for response content.
-var webClient = new JsonHttpClient<DataModel>();
-var resp = webClient.SendAsync(new HttpRequestMessage(HttpMethod.Get, url));
-// resp is an instance of the DataModel class.
+```csharp
+// Suppose you have a class NameAndDescription with properties Name and Description.
+url = "https://github.com/compositejs/datasense/raw/master/package.json";
+var webClient = new JsonHttpClient<NameAndDescription>();
+var packageInfo = await webClient.SendAsync(new HttpRequestMessage(HttpMethod.Get, url));
+
+// packageInfo.Name == "datasense"
 ```
