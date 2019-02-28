@@ -64,7 +64,7 @@ For the 3rd party token resolver, you can just implement abstract class `TokenRe
 ```csharp
 public class WnsTokenResolver : TokenResolver
 {
-    private readonly Uri loginUri = new Uri("https://login.live.com/accesstoken.srf");
+    private const string LOGIN_URL = "https://login.live.com/accesstoken.srf";
 
     public TokenResolver(AppAccessingKey appKey): base(appKey)
     {
@@ -78,23 +78,16 @@ public class WnsTokenResolver : TokenResolver
     {
     }
 
-    // Get the URI for resolving the access token.
-    protected override Uri GetResolveUri(SecureString appSecretKey)
+    // Implement the method to create the HTTP request message to send for resolving the access token.
+    protected override HttpRequestMessage CreateResolveMessage(SecureString appSecretKey)
     {
-        return loginUri;
-    }
-
-    // Implement the method to fill properties in the web client instance.
-    protected override JsonHttpClient<TokenInfo> CreateWebClient(SecureString appSecretKey)
-    {
-        var webClient = base.CreateWebClient(appSecretKey);
-        if (webClient.Uri != null) return webClient;
-        webClient.Method = HttpMethod.Post;
-        webClient.RequestContent = new StringContent(
-            $"grant_type=client_credentials&client_id={HttpUtility.UrlEncode(AppId)}&client_secret={HttpUtility.UrlEncode(appSecretKey.ToUnsecureString())}&scope=notify.windows.com",
-            Encoding.UTF8,
-            "application/x-www-form-urlencoded");
-        return webClient;
+        return new HttpRequestMessage(HttpMethod.Post, LOGIN_URL)
+        {
+            Content = new StringContent(
+                $"grant_type=client_credentials&client_id={HttpUtility.UrlEncode(AppId)}&client_secret={HttpUtility.UrlEncode(appSecretKey.ToUnsecureString())}&scope=notify.windows.com",
+                Encoding.UTF8,
+                "application/x-www-form-urlencoded")
+        };
     }
 }
 ```
