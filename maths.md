@@ -51,12 +51,13 @@ var num1 = EnglishNumber.Default.ToString(12345.67);
 var num2 = EnglishNumber.Default.ToString(12345, true);
 ```
 
-And for Chinese.
+And for Chinese and Japanese.
 
 - `ChineseNumber.Simplified` Simplified Chinese number.
 - `ChineseNumber.SimplifiedUppercase` Simplified Chinese uppercase number.
 - `ChineseNumber.Traditional` Traditional Chinese number.
 - `ChineseNumber.TraditionalUppercase` Traditional Chinese uppercase number.
+- `JapaneseNumber.Default` Japanese number.
 
 ```csharp
 // Get the string for a specific number. It should be following.
