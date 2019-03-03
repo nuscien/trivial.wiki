@@ -80,7 +80,7 @@ ChineseNumber.SimplifiedUppercase.ToString(12345);
 
 ## Set
 
-- `NullableValueSimpleInterval<T>` Interval, such as [20, 100).
+- `NullableValueSimpleInterval<T>` Interval, such as `[20, 100)`.
 
 ## Rectangular coordinates
 
