@@ -89,7 +89,7 @@ var num3 = ChineseNumber.Simplified.ToApproximationString(1234567);
 
 ## Set
 
-- `NullableValueSimpleInterval<T>` & `StructValueSimpleInterval<T>` Interval, e.g. `new StructValueSimpleInterval<int>(20, 100, true, false)` means `[20, 100)`.
+- `NullableValueSimpleInterval<T>` & `StructValueSimpleInterval<T>` Interval, e.g. `new StructValueSimpleInterval<int>(20, 100, false, true)` means `[20, 100)`.
 
 ## Rectangular coordinates
 
