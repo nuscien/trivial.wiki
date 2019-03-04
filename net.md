@@ -40,7 +40,7 @@ Lots of web response body is based on JSON format so we provide an easy way to d
 // Suppose you have a class NameAndDescription with properties Name and Description.
 url = "https://github.com/compositejs/datasense/raw/master/package.json";
 var webClient = new JsonHttpClient<NameAndDescription>();
-var packageInfo = await webClient.SendAsync(new HttpRequestMessage(HttpMethod.Get, url));
+var packageInfo = await webClient.SendAsync(HttpMethod.Get, url);
 
 // packageInfo.Name == "datasense"
 ```
