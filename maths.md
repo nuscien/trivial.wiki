@@ -49,6 +49,10 @@ var num1 = EnglishNumber.Default.ToString(12345.67);
 // Get the string of the digit one by one by setting the 2nd arg as true. It should be following.
 // one two three four five
 var num2 = EnglishNumber.Default.ToString(12345, true);
+
+// Get the string of an approximation for a specific number. It should be following.
+// 1.2M
+var num3 = EnglishNumber.Default.ToApproximationString(1234567);
 ```
 
 And for Chinese and Japanese.
@@ -71,6 +75,11 @@ ChineseNumber.Simplified.ToString(12345, true);
 // Get the uppercase number string. It should be following.
 // 壹萬贰仟叄佰肆拾伍
 ChineseNumber.SimplifiedUppercase.ToString(12345);
+
+
+// Get the string of an approximation for a specific number. It should be following.
+// 123.5万
+var num3 = ChineseNumber.Simplified.ToApproximationString(1234567);
 ```
 
 ## Angle and polar point
