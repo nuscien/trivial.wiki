@@ -38,7 +38,7 @@ Lots of web response body is based on JSON format so we provide an easy way to d
 
 ```csharp
 // Suppose you have a class NameAndDescription with properties Name and Description.
-url = "https://github.com/compositejs/datasense/raw/master/package.json";
+const url = "https://github.com/compositejs/datasense/raw/master/package.json";
 var webClient = new JsonHttpClient<NameAndDescription>();
 var packageInfo = await webClient.SendAsync(HttpMethod.Get, url);
 
