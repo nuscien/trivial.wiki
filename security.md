@@ -4,7 +4,17 @@ Provides some helper functions and extension functions for symmetric algorithm, 
 
 In `Trivial.Security` namespace of `Trivial.dll` [library](./core).
 
-## Encrypt and hash
+## RSA
+
+You can convert a PEM (OpenSSL RSA key) or an XML string to the `RSAParameters` class.
+
+```csharp
+var parameters = RSAUtility.Parse(pem);
+```
+
+And you can convert back by using the extension function `ToPrivatePem` or `ToPublicPem`. And also you can use the extension function `ToXElement` to export the XML.
+
+## Symmetric
 
 You can encrypt a secret string or decrypt a cipher string by symmetric algorithm as following.
 
@@ -19,7 +29,9 @@ var cipher = SymmetricUtilities.Encrypt(Aes.Create, original, key, iv);
 var back = SymmetricUtilities.Decrypt(Aes.Create, cipher, key, iv); // back == original
 ```
 
-And the hash sample is here.
+### Hash
+
+You can use hash a string and validate it.
 
 ```csharp
 var original = "The string to hash";
@@ -91,3 +103,9 @@ public class WnsTokenResolver : TokenResolver
     }
 }
 ```
+
+## Token exchange based on RSA
+
+You can save the access token locally and send it to server after encryption by the public key from the other side. And send a public key registered in current container to the other side so that it can use the same mechanism to transfer the token encrypted back and you can decrypt it by your private key.
+
+Class `RsaTokenExchange` will help you to do so in both sides.
