@@ -6,13 +6,13 @@ In `Trivial.Security` namespace of `Trivial.dll` [library](./core).
 
 ## RSA
 
-You can convert a PEM (OpenSSL RSA key) or an XML string to the `RSAParameters` class.
+You can parse a PEM string (OpenSSL RSA key) or an XML string to the `RSAParameters` class.
 
 ```csharp
 var parameters = RSAUtility.Parse(pem);
 ```
 
-And you can convert back by using the extension function `ToPrivatePEM` or `ToPublicPEM`. And also you can use the extension function `ToXElement` to export the XML.
+And you can convert back by using the extension function `ToPrivatePEMString` or `ToPublicPEMString`. And also you can use the extension function `ToXElement` to export the XML.
 
 ## Symmetric
 
@@ -111,23 +111,23 @@ You can save the access token locally and send it to server after encryption by 
 Class `RsaTokenExchange` will help you to do so in both sides.
 
 ```csharp
-// Prepare the token exchange.
+// Create a token exchange instance and create a pair of RSA key.
 var token = new RsaTokenExchange();
 token.CreateCrypto();
 
 // Get the public key to send to the other side
 // so that they can use this to encrypt the access token
 // and send back to us.
-var publicKey = token.PublicKey.ToPublicPEM();
+var publicKey = token.PublicKey.ToPublicPEMString();
 
 // Save the access token from the other side.
 // The access token is encrypted by the current public key
-// and we can decrypt by the private key.
+// and we can decrypt by the private key stored in this instance to save.
 token.DecryptToken(tokenReceived);
 
 // Save the other side public key.
-// otherSidePublicKey = - an RSAParameters from the other side -
-token.EncryptKey = otherSidePublicKey;
+var otherSidePublicKey = ...; // An RSAParameters from the other side.
+token.EncryptKey = RSAUtility.Parse(otherSidePublicKey);
 
 // Get the Base64 of the token encrypted by the other side public key.
 var tokenToSend = token.EncryptToken();
