@@ -4,6 +4,6 @@ Provides collection utilities.
 
 In `Trivial.Collection` namespace of `Trivial.dll` [library](./core).
 
-## Key value pairs
+## Extensions
 
-You can create an instance of the `KeyValuePairs<TKey, TValue>` class to manage a set of `KeyValuePair<TKey, TValue>`.
+You can use the extension methods for the instance of the `IEnumerable<KeyValuePairs<TKey, TValue>>` class and other collection.
