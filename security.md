@@ -126,7 +126,7 @@ var publicKey = token.PublicKey.ToPublicPEMString();
 token.DecryptToken(tokenReceived);
 
 // Save the other side public key.
-var otherSidePublicKey = ...; // An RSAParameters from the other side.
+var otherSidePublicKey = ...; // An RSA public key from the other side.
 token.EncryptKey = RSAUtility.Parse(otherSidePublicKey);
 
 // Get the Base64 of the token encrypted by the other side public key.
