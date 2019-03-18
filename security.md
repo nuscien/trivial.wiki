@@ -36,7 +36,7 @@ You can use hash a string and validate it.
 ```csharp
 var original = "The string to hash";
 var sha256 = HashUtilities.ComputeHashString(SHA256.Create, original);
-var isVerified = HashUtilities.Verify(SHA256.Create, original, sha256); // true
+var isVerified = HashUtilities.Verify(SHA256.Create, original, sha256); // --> true
 ```
 
 ## Secure string
