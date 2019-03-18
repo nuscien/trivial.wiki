@@ -57,6 +57,9 @@ var password = "123456".ToSecure();
 // You need pass the arguments with the new password,
 // optional old password and optional confirm new password.
 password.Set("654321", "123456", "654321");
+
+// Convert to plain string.
+password.ToUnsecureString(); // --> 654321
 ```
 
 ## Authentication
