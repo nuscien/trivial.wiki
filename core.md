@@ -17,7 +17,7 @@ Or you can also clone the repository to build and add the reference to your proj
 - [Task and retry policy](./tasks)
 - [Maths and numbers](./maths)
 - [Network](./net)
-- [Security](./security)
+- [Security and authentication](./security)
 - [File and stream](./io)
 - [Geography](./geo)
 - [Data](./data)
