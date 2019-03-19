@@ -1,4 +1,4 @@
-# Security
+# Security & Authentication
 
 Provides some helper functions and extension functions for symmetric algorithm, hash algorithm and `System.Security.SecureString`. And contains some models and client for OAuth.
 
