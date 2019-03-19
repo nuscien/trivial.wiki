@@ -6,13 +6,13 @@ In `Trivial.Security` namespace of `Trivial.dll` [library](./core).
 
 ## RSA
 
-You can parse a PEM string (OpenSSL RSA key) or an XML string to the `RSAParameters` class.
+You can parse a PEM string (OpenSSL RSA key) or an XML format string to the `RSAParameters` class.
 
 ```csharp
 var parameters = RSAUtility.Parse(pem);
 ```
 
-And you can convert back by using the extension function `ToPrivatePEMString` or `ToPublicPEMString`. And also you can use the extension function `ToXElement` to export the XML.
+And you can convert back by using the extension function `ToPrivatePEMString` or `ToPublicPEMString`. And also you can use the extension function `ToXElement` to export as XML.
 
 ## Symmetric
 
@@ -31,7 +31,7 @@ var back = SymmetricUtilities.Decrypt(Aes.Create, cipher, key, iv); // back == o
 
 ### Hash
 
-You can use hash a string and validate it.
+You can hash a string and validate it.
 
 ```csharp
 var original = "The string to hash";
