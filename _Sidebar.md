@@ -1,10 +1,10 @@
 ## [Trivial](./core)
 
 - [Task and retry policy](./tasks)
-- [Maths and numbers](./maths)
+- [Maths & numbers](./maths)
 - [Network](./net)
-- [Security](./security)
-- [File and stream](./io)
+- [Security & Authentication](./security)
+- [File & stream](./io)
 - [Geography](./geo)
 - [Data](./data)
 
