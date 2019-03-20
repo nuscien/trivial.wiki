@@ -114,6 +114,23 @@ public class WnsTokenResolver : TokenResolver
 }
 ```
 
+## JWT
+
+You can create a JSON web token to get the string encoded by initializing a new instance of the `JsonWebToken` class.
+
+```csharp
+var secret = "a secret string";
+var jwt = JsonWebToken<Model>.CreateHS512(new Model(), secret);
+var jwtStr = jwt.ToEncodedString();
+
+// Get authentication header value.
+var header = jwt.ToAuthenticationHeaderValue();
+
+// Parse and verify.
+var jwtSame = JsonWebToken<Model>.CreateHS512(jwtStr, secret); // jwtSame.ToEncodedString() == jwtStr
+```
+
+
 ## Token exchange based on RSA
 
 You can save the access token locally and send it to server after encryption by the public key from the other side. And send a public key registered in current container to the other side so that it can use the same mechanism to transfer the token encrypted back and you can decrypt it by your private key.
