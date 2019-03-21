@@ -119,17 +119,16 @@ public class WnsTokenResolver : TokenResolver
 You can create a JSON web token to get the string encoded by initializing a new instance of the `JsonWebToken` class.
 
 ```csharp
-var secret = "a secret string";
-var jwt = JsonWebToken<Model>.CreateHS512(new Model(), secret);
+var sign = HashSignatureProvider.CreateHS512("a secret string");
+var jwt = new JsonWebToken<Model>(new Model(), sign);
 var jwtStr = jwt.ToEncodedString();
 
-// Get authentication header value.
+// Get authenticiation header value.
 var header = jwt.ToAuthenticationHeaderValue();
 
-// Parse and verify.
-var jwtSame = JsonWebToken<Model>.CreateHS512(jwtStr, secret); // jwtSame.ToEncodedString() == jwtStr
+// Parse.
+var jwtSame = JsonWebToken<Model>.Parse(jwtStr, sign); // jwtSame.ToEncodedString() == jwtStr
 ```
-
 
 ## Token exchange based on RSA
 
