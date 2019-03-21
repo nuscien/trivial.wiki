@@ -134,11 +134,11 @@ var jwtSame = JsonWebToken<Model>.Parse(jwtStr, sign); // jwtSame.ToEncodedStrin
 
 You can save the access token locally and send it to server after encryption by the public key from the other side. And send a public key registered in current container to the other side so that it can use the same mechanism to transfer the token encrypted back and you can decrypt it by your private key.
 
-Class `RsaTokenExchange` will help you to do so in both sides.
+Class `RSATokenExchange` will help you to do so in both sides.
 
 ```csharp
 // Create a token exchange instance and create a pair of RSA key.
-var token = new RsaTokenExchange();
+var token = new RSATokenExchange();
 token.CreateCrypto();
 
 // Get the public key to send to the other side
@@ -157,6 +157,11 @@ token.EncryptKey = RSAUtility.Parse(otherSidePublicKey);
 
 // Get the Base64 of the token encrypted by the other side public key.
 var tokenToSend = token.EncryptToken();
+
+// Get the authentication header value in JSON web token format
+// using HMAC SHA-512 keyed hash algorithm to signature for example.
+var sign = HashSignatureProvider.CreateHS512("a secret string");
+var jwt = token.ToJsonWebTokenAuthenticationHeaderValue(sign);
 ```
 
 So you can use this in both 2 sides. Following is an example of flow, suppose one is server side and another is client side.
