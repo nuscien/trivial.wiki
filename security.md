@@ -76,42 +76,26 @@ You can use following additional models for OAuth and app key.
 - `TokenInfo` The access token and other properties.
 - `AppAccessingKey` The app identifier and secret key.
 
-You can also implement the `OpenIdTokenClient` abstract class for OAuth client to following scenarios.
-
-- Validate a code and get its access token.
-- Refresh the access token.
-
-For the 3rd party token resolver, you can just implement abstract class `TokenResolver`, and get its access token by calling its `GetAsync()` member method. Following is a sample for Windows Push Notification Service.
+You can access the resources required access token authentication by using an instance of the `OAuthClient` class with the `AppAccessingKey` instance, scope and authorization URI. Following is an example for WNS.
 
 ```csharp
-public class WnsTokenResolver : TokenResolver
+// Inialize a new instance of OAuth client
+// with client identifier, client secret, authorization URI and scope.
+var oauth = new OAuthClient("client_id", "client_secret")
 {
-    private const string LOGIN_URL = "https://login.live.com/accesstoken.srf";
+    TokenResolverUri = "https://login.live.com/accesstoken.srf",
+    ScopeString = "notify.windows.com"
+};
 
-    public TokenResolver(AppAccessingKey appKey): base(appKey)
-    {
-    }
+// Get access token.
+await oauth.ResolveTokenAsync(new ClientTokenRequestBody());
 
-    public TokenResolver(string appId, string appSecretKey): base(appId, appSecretKey)
-    {
-    }
+// Then you can create the JSON HTTP web client when you need,
+// And it will set the access token into the authorization header.
+var httpClient = oauth.Create<ResponseBody>();
 
-    public TokenResolver(string appId, SecureString appSecretKey): base(appId, appSecretKey)
-    {
-    }
-
-    // Implement the method to create the HTTP request message to send for resolving the access token.
-    protected override HttpRequestMessage CreateResolveMessage(SecureString appSecretKey)
-    {
-        return new HttpRequestMessage(HttpMethod.Post, LOGIN_URL)
-        {
-            Content = new StringContent(
-                $"grant_type=client_credentials&client_id={HttpUtility.UrlEncode(AppId)}&client_secret={HttpUtility.UrlEncode(appSecretKey.ToUnsecureString())}&scope=notify.windows.com",
-                Encoding.UTF8,
-                "application/x-www-form-urlencoded")
-        };
-    }
-}
+// And, of course, you can get the access token by following property.
+var token = oauth.Token;
 ```
 
 ## JWT
