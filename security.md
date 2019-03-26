@@ -83,7 +83,7 @@ You can access the resources required access token authentication by using an in
 // with client identifier, client secret, authorization URI and scope.
 var oauth = new OAuthClient("client_id", "client_secret")
 {
-    TokenResolverUri = "https://login.live.com/accesstoken.srf",
+    TokenResolverUri = new Uri("https://login.live.com/accesstoken.srf"),
     ScopeString = "notify.windows.com"
 };
 
