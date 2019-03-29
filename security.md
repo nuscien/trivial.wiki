@@ -81,11 +81,11 @@ You can access the resources required access token authentication by using an in
 ```csharp
 // Inialize a new instance of OAuth client
 // with client identifier, client secret, authorization URI and scope.
-var oauth = new OAuthClient("client_id", "client_secret")
-{
-    TokenResolverUri = new Uri("https://login.live.com/accesstoken.srf"),
-    ScopeString = "notify.windows.com"
-};
+var oauth = new OAuthClient(
+    "client_id",        // Client ID.
+    "client_secret",    // Client secret.
+    new Uri("https://login.live.com/accesstoken.srf"),
+    "notify.windows.com");
 
 // Get access token.
 await oauth.ResolveTokenAsync(new ClientTokenRequestBody());
