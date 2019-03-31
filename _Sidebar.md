@@ -1,11 +1,50 @@
-## [Trivial](./core)
+## API
 
-- [Task and retry policy](./tasks)
-- [Maths & numbers](./maths)
+[Trivial.Tasks](./tasks)
+
+- [Hit task](./hittask)
+- [retry policy](./retry)
+
+[Trivial.Maths](./maths)
+
+- [Arithemtic](./arithemtic)
+- [Numbers](./numbers)
+- [Spatial](./spatial)
+- [Set](./set)
+
+[Trivial.Network](./net)
+
 - [Network](./net)
-- [Security & Authentication](./security)
-- [File & stream](./io)
-- [Geography](./geo)
-- [Data](./data)
 
-## [Trivial.Console](./console)
+[Trivial.Security](./security)
+
+- [OAuth](./oauth)
+- [RSA](./rsa)
+- [Hash](./hash)
+- [Symmetric](./symmetric)
+- [Secure string](./securitystring)
+
+[Trivial.IO](./io)
+
+- [File & directory](./file)
+- [Stream](./stream)
+
+[Trivial.Geography](./geo)
+
+- [Geography](./geo)
+
+[Trivial.Data](./data)
+
+- [CSV](./csv)
+- [Cache](./cache)
+- [Criteria](./criteria)
+- [Data reader](./datareader)
+
+[Trivial.Console](./console)
+
+- [Trivial.Console](./console)
+
+## Libraries
+
+- [Trivial](./core)
+- [Trivial.Console](./console)

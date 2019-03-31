@@ -5,7 +5,7 @@ Trivial libraries contain a lot of utilities, models and components, which are u
 - [Trivial](./core)
 - [Trivial.Console](./console)
 
-You can click or tap the link in the right menu side to get details.
+You can click or tap the link in the right/bottom menu side to get details.
 
 ## License
 

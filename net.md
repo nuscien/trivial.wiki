@@ -32,6 +32,8 @@ var httpUri = HttpUri.Parse(url);
 // (HttpUri)(new Uri(url)) == httpUri
 ```
 
+For accessing query, you can use the `QueryData` class.
+
 ## JSON HTTP client
 
 Lots of web response body is based on JSON format so we provide an easy way to deserialize them.
