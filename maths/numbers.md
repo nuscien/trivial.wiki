@@ -8,53 +8,62 @@ In `Trivial.Maths` namespace of `Trivial.dll` [library](./core).
 
 You can get some number symbols in string by the constants fields of the `NumberSymbols` class and the `BooleanSymbols` class.
 
-## Roman number
+## Roman numerals
 
-You can get the Roman number in `RomanNumber.Uppercase` static property and `RomanNumber.Lowercase` for lowercase.
+You can get the Roman numerals in `RomanNumerals.Uppercase` static property and `RomanNumerals.Lowercase` for lowercase.
 
-## English number
+## English numerals
 
 For English speakers, you can get the English words for a specific number.
 
 ```csharp
 // Get the string for a specific number. It should be following.
 // twelve thousand three hundred and forty-five point six seven
-var num1 = EnglishNumber.Default.ToString(12345.67);
+var num1 = EnglishNumerals.Default.ToString(12345.67);
 
 // Get the string of the digit one by one by setting the 2nd arg as true. It should be following.
 // one two three four five
-var num2 = EnglishNumber.Default.ToString(12345, true);
+var num2 = EnglishNumerals.Default.ToString(12345, true);
 
 // Get the string of an approximation for a specific number. It should be following.
 // 1.2M
-var num3 = EnglishNumber.Default.ToApproximationString(1234567);
+var num3 = EnglishNumerals.Default.ToApproximationString(1234567);
 ```
 
-## Chinese and Japanese number
+## Chinese and Japanese numerals
 
 For Chinese and Japanese, you can get by following way.
 
-- `ChineseNumber.Simplified` Simplified Chinese number.
-- `ChineseNumber.SimplifiedUppercase` Simplified Chinese uppercase number.
-- `ChineseNumber.Traditional` Traditional Chinese number.
-- `ChineseNumber.TraditionalUppercase` Traditional Chinese uppercase number.
-- `JapaneseNumber.Default` Japanese number.
+- `ChineseNumerals.Simplified` Simplified Chinese numerals.
+- `ChineseNumerals.SimplifiedUppercase` Simplified Chinese uppercase numerals.
+- `ChineseNumerals.Traditional` Traditional Chinese numerals.
+- `ChineseNumerals.TraditionalUppercase` Traditional Chinese uppercase numerals.
+- `JapaneseNumerals.Default` Japanese numerals.
 
 ```csharp
 // Get the string for a specific number. It should be following.
 // 一万两千三百四十五点六七
-ChineseNumber.Simplified.ToString(12345.67);
+ChineseNumerals.Simplified.ToString(12345.67);
 
 // Get the string of the digit one by one by setting the 2nd arg as true. It should be following.
 // 一二三四五
-ChineseNumber.Simplified.ToString(12345, true);
+ChineseNumerals.Simplified.ToString(12345, true);
 
 // Get the uppercase number string. It should be following.
 // 壹萬贰仟叄佰肆拾伍
-ChineseNumber.SimplifiedUppercase.ToString(12345);
-
+ChineseNumerals.SimplifiedUppercase.ToString(12345);
 
 // Get the string of an approximation for a specific number. It should be following.
 // 123.5万
-var num3 = ChineseNumber.Simplified.ToApproximationString(1234567);
+var num3 = ChineseNumerals.Simplified.ToApproximationString(1234567);
 ```
+
+## Positional notation
+
+You can convert a number to a specific positional notation.
+
+```csharp
+var num = Arithmetic.ToPositionalNotationString(365, 24); // => f5
+```
+
+The minimum type is 2 and maximum type is 36.
