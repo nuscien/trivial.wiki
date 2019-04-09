@@ -41,6 +41,12 @@ You can create a JSON web token to get an authorization header in HTTP request b
 // Create a hash signature provider.
 var sign = HashSignatureProvider.CreateHS512("a secret string");
 
+// Create a payload.
+// So you need a class as the JWT payload.
+// You can also inherit from JsonWebTokenPayload class if you need which contains some useful fields.
+// Suppose we have a class Model here to use.
+var model = new Model();
+
 // Create a JWT instance.
 var jwt = new JsonWebToken<Model>(new Model(), sign);
 
