@@ -35,11 +35,16 @@ var token = oauth.Token;
 
 ## JWT
 
-You can create a JSON web token to get the string encoded by initializing a new instance of the `JsonWebToken` class.
+You can create a JSON web token to get an authorization header in HTTP request by initializing a new instance of the `JsonWebToken` class.
 
 ```csharp
+// Create a hash signature provider.
 var sign = HashSignatureProvider.CreateHS512("a secret string");
+
+// Create a JWT instance.
 var jwt = new JsonWebToken<Model>(new Model(), sign);
+
+// Get the JWT string encoded.
 var jwtStr = jwt.ToEncodedString();
 
 // Get authenticiation header value.
@@ -48,3 +53,31 @@ var header = jwt.ToAuthenticationHeaderValue();
 // Parse.
 var jwtSame = JsonWebToken<Model>.Parse(jwtStr, sign); // jwtSame.ToEncodedString() == jwtStr
 ```
+
+And you can also parse a JWT string by following way.
+
+```csharp
+var parser = new JsonWebToken<Model>.Parser(jwtStr);
+
+// Verify.
+var isVerified = parser.Verify(sign);
+
+// Get payload model.
+var payload = parser.GetPayload();
+
+// Convert to a JWT instance.
+var jwt = parser.ToToken(sign, true);
+```
+
+Following are the signature providers. You can call one of these function and pass the secret as a parameter.
+
+| Algorithm Name | Function Name |
+| -------------- | ------------------------- |
+| HS512 | `HashSignatureProvider.CreateHS512` |
+| HS384 | `HashSignatureProvider.CreateHS384` |
+| HS256 | `HashSignatureProvider.CreateHS256` |
+| RS512 | `RSASignatureProvider.CreateRS512` |
+| RS384 | `RSASignatureProvider.CreateRS384` |
+| RS256 | `RSASignatureProvider.CreateRS256` |
+
+You can also initialize a new instance of the `KeyedSignatureProvider` class for your own signature provider.
