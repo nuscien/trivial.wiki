@@ -4,9 +4,9 @@ Secure string utility and secret exchange.
 
 In `Trivial.Security` namespace of `Trivial.dll` [library](./core).
 
-## Secure string utility
+## Secure string extensions
 
-You can use the extension methods in `SecureStringExtension` class to convert secret between `SecureString` and `String`/`StringBuilder`/`Byte[]`.
+You can use the extension methods in `SecureStringExtensions` class to convert secret between `SecureString` and `String`/`StringBuilder`/`Byte[]`.
 
 ## Secret exchange based on RSA
 
