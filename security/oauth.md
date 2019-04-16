@@ -87,3 +87,5 @@ Following are the signature providers. You can call one of these function and pa
 | RS256 | `RSASignatureProvider.CreateRS256` |
 
 You can also initialize a new instance of the `KeyedSignatureProvider` class for your own signature provider.
+
+See [jwt.io](https://jwt.io/) to test JWT or get details about it.
