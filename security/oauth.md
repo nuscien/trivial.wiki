@@ -88,4 +88,4 @@ Following are the signature providers. You can call one of these function and pa
 
 You can also initialize a new instance of the `KeyedSignatureProvider` class for your own signature provider.
 
-See [jwt.io](https://jwt.io/) to test JWT or get details about it.
+See [JWT.IO](https://jwt.io/) to test JWT or get details about it.
