@@ -4,7 +4,7 @@ RSA utility and related models.
 
 In `Trivial.Security` namespace of `Trivial.dll` [library](./core).
 
-## RSA parameters utility
+## RSA parameters convert
 
 You can parse a PEM string (OpenSSL RSA key) or an XML format string to the `RSAParameters` class.
 
