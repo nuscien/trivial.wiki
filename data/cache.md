@@ -24,14 +24,3 @@ if (!cache.TryGet("abcd", out item))
     item = new Model();
 }
 ```
-
-## Criteria
-
-You can use criteria models and manage your query. It includes following implementation.
-
-- `PropertyCriteria` single property criteria.
-- `CollectionCriteria` a group of property criteria and/or collection criteria with boolean operation.
-
-## List data reader
-
-You can create a DB data reader for a generic list by `ListDataReader<T>`.
