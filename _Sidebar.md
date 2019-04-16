@@ -19,7 +19,7 @@
 [Trivial.Security](./security)
 
 - [OAuth](./oauth)
-- [RSA](./rsa)
+- [RSA parameters](./rsa)
 - [Hash](./hash)
 - [Symmetric](./symmetric)
 - [Secure string](./securitystring)
