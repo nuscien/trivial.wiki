@@ -3,7 +3,7 @@
 [Trivial.Tasks](./tasks)
 
 - [Hit task](./hittask)
-- [retry policy](./retry)
+- [Retry policy](./retry)
 
 [Trivial.Maths](./maths)
 
@@ -28,6 +28,7 @@
 
 - [File & directory](./file)
 - [Stream](./stream)
+- [Characters reader](./charsreader)
 
 [Trivial.Geography](./geo)
 
