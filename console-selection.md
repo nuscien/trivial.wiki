@@ -2,7 +2,7 @@
 
 A console component to let user select an item in a specific list.
 
-In `Trivial.Console` namespace of `Trivial.dll` [library](./core).
+In `Trivial.Console` namespace of `Trivial.dll` [library](./console).
 
 ## Selection
 
