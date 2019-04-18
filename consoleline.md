@@ -1,3 +1,9 @@
+# Console line
+
+A console component to let user write text.
+
+In `Trivial.Console` namespace of `Trivial.dll` [library](./console).
+
 ## Console line
 
 You can write a specified string value to the standard output stream and then change it. Following is a sample.
