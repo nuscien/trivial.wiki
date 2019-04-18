@@ -1,5 +1,11 @@
 # Selection
 
+A console component to let user select an item in a specific list.
+
+In `Trivial.Console` namespace of `Trivial.dll` [library](./core).
+
+## Selection
+
 You can have a way to list a lot of items so that user can select one of them just by arrow key.
 
 ```csharp
