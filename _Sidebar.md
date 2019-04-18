@@ -43,7 +43,9 @@
 
 [Trivial.Console](./console)
 
-- [Trivial.Console](./console)
+- [Console arguments](./console-args)
+- [Console line](./console-line)
+- [Selection](./console-selection)
 
 ## Libraries
 
