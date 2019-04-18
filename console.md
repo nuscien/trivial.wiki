@@ -14,6 +14,8 @@ PM > Install-Package Trivial.Console
 
 Or you can also clone the repository to build and add the reference to your project.
 
+## Namespace
+
 Then add following namespace to your code file to use.
 
 ```csharp
