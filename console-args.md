@@ -1,3 +1,9 @@
+# Console arguments
+
+A console component to let user write text.
+
+In `Trivial.Console` namespace of `Trivial.dll` [library](./console).
+
 ## Arguments
 
 You can parse a string array arguments or a string arguments to a readable object by programming.
