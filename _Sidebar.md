@@ -13,9 +13,9 @@
 - [Spatial](./spatial)
 - [Set](./set)
 
-[Trivial.Network](./net)
+[Trivial.Net](./net)
 
-- [Network](./net)
+- [Net](./net)
 
 [Trivial.Security](./security)
 
@@ -25,16 +25,6 @@
 - [Symmetric](./symmetric)
 - [Secure string](./securitystring)
 
-[Trivial.IO](./io)
-
-- [File & directory](./file)
-- [Stream](./stream)
-- [Characters reader](./charsreader)
-
-[Trivial.Geography](./geo)
-
-- [Geography](./geo)
-
 [Trivial.Data](./data)
 
 - [CSV](./csv)
@@ -42,10 +32,20 @@
 - [Criteria](./criteria)
 - [Data reader](./datareader)
 
+[Trivial.IO](./io)
+
+- [File & directory](./file)
+- [Stream](./stream)
+- [Characters reader](./charsreader)
+
 [Trivial.Reflection](./reflection)
 
 - [Singleton](./singleton)
 - [Error handling](./error-handling)
+
+[Trivial.Geography](./geo)
+
+- [Geography](./geo)
 
 [Trivial.Console](./console)
 
