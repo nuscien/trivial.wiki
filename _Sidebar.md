@@ -3,6 +3,7 @@
 [Trivial.Tasks](./tasks)
 
 - [Hit task](./hittask)
+- [Equipartition task](./equipartition-task)
 - [Retry policy](./retry)
 
 [Trivial.Maths](./maths)
@@ -40,6 +41,11 @@
 - [Cache](./cache)
 - [Criteria](./criteria)
 - [Data reader](./datareader)
+
+[Trivial.Reflection](./reflection)
+
+- [Singleton](./singleton)
+- [Error handling](./error-handling)
 
 [Trivial.Console](./console)
 
