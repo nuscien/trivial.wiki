@@ -6,7 +6,8 @@ In `Trivial.Tasks` namespace of `Trivial.dll` [library](./core).
 
 ### Debounce
 
-Maybe a handler will be asked to process several times in a short time but you just want to process once at the last time because the previous ones are obsolete. A sample scenario is real-time search. You can use following method to do so.
+You may request to call a specific action several times in a short time but only the last one should be processed and previous ones should be ignored.
+A sample scenario is real-time search.
 
 ```csharp
 var task = HitTask.Debound(() => {
@@ -19,12 +20,26 @@ task.ProcessAsync();
 
 ### Throttle
 
-A handler to be frozen for a while after it has processed.
+You may want to request to call an action only once in a short time even if you request to call several times. The rest will be ignored.
 
 ```csharp
 var task = HitTask.Throttle(() => {
     // Do something...
 }, TimeSpan.FromMilliseconds(10000));
+
+// Somewhere to raise.
+task.ProcessAsync();
+```
+
+### Times
+
+You can define an action can be only processed only when request to call in the specific times range and others will be ignored.
+A sample scenario is double click.
+
+```csharp
+var task = HitTask.Times(() => {
+    // Do something...
+}, 2, 2, TimeSpan.FromMilliseconds(200));
 
 // Somewhere to raise.
 task.ProcessAsync();
@@ -43,15 +58,3 @@ var task = HitTask.Multiple(() => {
 task.ProcessAsync();
 ```
 
-### Times
-
-A handler to process for the specific times only and it will be reset after a while. A sample scenario is double click.
-
-```csharp
-var task = HitTask.Times(() => {
-    // Do something...
-}, 2, 2, TimeSpan.FromMilliseconds(200));
-
-// Somewhere to raise.
-task.ProcessAsync();
-```
