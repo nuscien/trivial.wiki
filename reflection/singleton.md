@@ -23,8 +23,8 @@ num = SingletonResolver.Instance.Resolve<int>("seven"); // num -> 7
 
 // More test.
 num = SingletonResolver.Instance.Resolve<int>(); // num -> 56
-SingletonResolver.Instance.Register<int>(32);
-num = SingletonResolver.Instance.Resolve<int>(); // num -> 56
+SingletonResolver.Instance.Register<int>(() => 32);
+num = SingletonResolver.Instance.Resolve<int>(); // num -> 32
 num = SingletonResolver.Instance.Resolve<int>("seven"); // num -> 7
 ```
 
