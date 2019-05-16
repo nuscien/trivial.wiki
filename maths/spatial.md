@@ -8,6 +8,7 @@ In `Trivial.Maths` namespace of `Trivial.dll` [library](./core).
 
 - `Angle` Angle.
 - `PolarPoint` The point in polar coordinates.
+- `SphericalPoint` The point in spherical coordinates.
 
 ## Rectangular coordinates
 
