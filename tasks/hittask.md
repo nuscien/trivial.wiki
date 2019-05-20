@@ -10,7 +10,7 @@ You may request to call a specific action several times in a short time but only
 A sample scenario is real-time search.
 
 ```csharp
-var task = HitTask.Debound(() => {
+var task = HitTask.Debounce(() => {
     // Do something...
 }, TimeSpan.FromMilliseconds(200));
 
