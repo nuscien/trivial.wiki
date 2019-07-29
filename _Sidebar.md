@@ -27,7 +27,6 @@
 
 [Trivial.Data](./data)
 
-- [CSV](./csv)
 - [Cache](./cache)
 - [Criteria](./criteria)
 - [Data reader](./datareader)
@@ -42,6 +41,10 @@
 
 - [Singleton](./singleton)
 - [Error handling](./error-handling)
+
+[Trivial.Text](./text)
+
+- [CSV](./csv)
 
 [Trivial.Geography](./geo)
 
