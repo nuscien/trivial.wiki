@@ -2,7 +2,9 @@
 
 CSV accessing.
 
-In `Trivial.Data` namespace of `Trivial.dll` [library](./core).
+In `Trivial.Text` namespace of `Trivial.dll` [library](./core).
+
+> In version 1.x of `Trivial.dll`, it is in `Trivial.Data` namespace.
 
 ## CSV parser
 
