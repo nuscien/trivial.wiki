@@ -1,8 +1,12 @@
 # Text
 
-Provides some helper functions and extension functions for text.
-
 In `Trivial.Text` namespace of `Trivial.dll` [library](./core).
+
+- [CSV](./csv)
+
+# String utilities
+
+Provides some helper functions and extension functions for text.
 
 ## String case
 
