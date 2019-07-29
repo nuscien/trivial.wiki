@@ -46,3 +46,12 @@ var packageInfo = await webClient.SendAsync(HttpMethod.Get, url);
 
 // packageInfo.Name == "datasense"
 ```
+
+And, it also support `Newtonsoft.Json.Linq.JObject` and `Newtonsoft.Json.Linq.JArray`.
+```csharp
+// Suppose you have a class NameAndDescription with properties Name and Description.
+var webClient2 = new JsonHttpClient<JObject>();
+var json = await webClient2.SendAsync(HttpMethod.Get, url);
+
+// packageInfo["Name"] == "datasense"
+
