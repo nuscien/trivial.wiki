@@ -15,10 +15,11 @@ Or you can also clone the repository to build and add the reference to your proj
 # Features
 
 - [Task and retry policy](./tasks)
-- [Maths and numbers](./maths)
+- [Text (also including JSON and CSV)](./text)
 - [Network](./net)
 - [Security and authentication](./security)
 - [Data](./data)
 - [File and stream](./io)
+- [Maths and numbers](./maths)
 - [Reflection](./reflection)
 - [Geography](./geo)
