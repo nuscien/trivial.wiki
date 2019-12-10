@@ -6,13 +6,6 @@
 - [Equipartition task](./equipartition-task)
 - [Retry policy](./retry)
 
-[Trivial.Maths](./maths)
-
-- [Arithemtic](./arithemtic)
-- [Numbers](./numbers)
-- [Spatial](./spatial)
-- [Set](./set)
-
 [Trivial.Net](./net)
 
 - [Net](./net)
@@ -31,6 +24,12 @@
 - [Criteria](./criteria)
 - [Data reader](./datareader)
 
+[Trivial.Text](./text)
+
+- [JSON](./json)
+- [CSV](./csv)
+- [String utilities](./string)
+
 [Trivial.IO](./io)
 
 - [File & directory](./file)
@@ -42,9 +41,12 @@
 - [Singleton](./singleton)
 - [Error handling](./error-handling)
 
-[Trivial.Text](./text)
+[Trivial.Maths](./maths)
 
-- [CSV](./csv)
+- [Arithemtic](./arithemtic)
+- [Numbers](./numbers)
+- [Spatial](./spatial)
+- [Set](./set)
 
 [Trivial.Geography](./geo)
 
