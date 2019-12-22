@@ -8,7 +8,7 @@
 
 [Trivial.Net](./net)
 
-- [Net](./net)
+- [Http Uri and JSON Http client](./net)
 
 [Trivial.Security](./security)
 
