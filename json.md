@@ -26,8 +26,9 @@ And you can write to an instance of `System.Text.Json.Utf8JsonWriter` by `WriteT
 
 Includes a lot of useful JSON converters so that you can use `System.Text.Json.Serialization.JsonConvertAttribute` attribute to use for member properties of the model.
 
-- `JsonJavaScriptTicksConverter` and `JsonUnixTimestampConverter`, and their nullable value conveters and fallback converters.
-- `JsonNumberStringConverter`.
-- `JsonStringListConverter` and `JsonStringListConverter.WhiteSpaceSeparatedConverter`.
-- `JsonObjectConverter`.
+- `JsonJavaScriptTicksConverter`, and its nullable value conveters and fallback converters, to convert `DateTime` or `DateTime?` from and to JavaScript ticks number in JSON.
+- `JsonUnixTimestampConverter`, and its nullable value conveters and fallback converters, to convert `DateTime` or `DateTime?` from and to Unix timestamp number in JSON.
+- `JsonNumberStringConverter`, to read number string in JSON.
+- `JsonStringListConverter` and its character separated converted (such as `JsonStringListConverter.WhiteSpaceSeparatedConverter`), to convert a string list in a string.
+- `JsonObjectConverter`, to convert `JsonObject` and `JsonArray`.
 
