@@ -11,13 +11,13 @@ In `Trivial.Text` namespace of `Trivial.dll` [library](./core).
 You can create a writable JSON DOM including JSON object `JsonObject` and JSON array `JsonArray`.
 
 ```csharp
-var json = new JsonObject();
-json.SetValue("prop-a", 1234);
-json.SetValue("prop-b", "opq");
-
-var arr = new JsonArray();
-json.Add(5678);
-json.Add("rst")
+var json = new JsonObject
+{
+    { "prop-a", 1234 },
+    { "prop-b", "opq" },
+    { "prop-c", true },
+    { "prop-d", new JsonArray { 5678, "rst" } }
+};
 ```
 
 And you can write to an instance of `System.Text.Json.Utf8JsonWriter` by `WriteTo` member method or get the JSON format string by `ToString` member method.
