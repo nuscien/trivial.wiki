@@ -28,7 +28,7 @@ Includes a lot of useful JSON converters so that you can use `System.Text.Json.S
 
 - `JsonJavaScriptTicksConverter`, and its nullable value conveters and fallback converters, to convert `DateTime` or `DateTime?` from and to JavaScript ticks number in JSON.
 - `JsonUnixTimestampConverter`, and its nullable value conveters and fallback converters, to convert `DateTime` or `DateTime?` from and to Unix timestamp number in JSON.
-- `JsonNumberStringConverter`, to read number string in JSON.
+- `JsonNumberConverter` and `JsonNumberConverter.NumberStringConverter`, to read number string in JSON.
 - `JsonStringListConverter` and its character separated converted (such as `JsonStringListConverter.WhiteSpaceSeparatedConverter`), to convert a string list in a string.
 - `JsonObjectConverter`, to convert `JsonObject` and `JsonArray`.
 
