@@ -4,6 +4,8 @@
 
 This library is based on .NET Core 3.1 (v2 is based on .NET Standard 2.0).
 
+[![NuGet package](https://img.shields.io/nuget/dt/Trivial)](https://www.nuget.org/packages/Trivial)
+
 You can install the package from [NuGet](https://www.nuget.org/packages/Trivial) to your project by following way.
 
 ```sh
