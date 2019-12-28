@@ -1,6 +1,5 @@
 # Trivial.Console
 
-
 [![NuGet package](https://img.shields.io/nuget/dt/Trivial.Console)](https://www.nuget.org/packages/Trivial.Console)
 
 The useful utilities for console application. You can use the library free for your console application to parse the arguments, write the selection, dispatch verbs, etc.
