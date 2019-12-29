@@ -32,3 +32,32 @@ Includes a lot of useful JSON converters so that you can use `System.Text.Json.S
 - `JsonStringListConverter` and its character separated converted (such as `JsonStringListConverter.WhiteSpaceSeparatedConverter`), to convert a string list in a string.
 - `JsonObjectConverter`, to convert `JsonObject` and `JsonArray`.
 
+For example.
+
+```csharp
+public class Model
+{
+    [JsonConverter(typeof(JsonNumberConverter))
+    public int Number { get; set; }
+
+    [JsonPropertyName("creation")]
+    [JsonConverter(typeof(JsonJavaScriptTicksConverter))
+    public DateTime CreationTime { get; set; }
+
+    [JsonConverter(typeof(JsonObjectConverter)]
+    public JsonObject Properties { get; set; }
+}
+```
+
+Now you can deserialize following JSON.
+
+```json
+{
+    "number": "1234",
+    "creation": 1577628663614,
+    "properties": {
+        "items": [ 5, 6, 7, "a", "b", "c" ]
+        "bool": true
+    }
+}
+```
