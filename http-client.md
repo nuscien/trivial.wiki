@@ -4,7 +4,7 @@ HTTP client extensions and JSON HTTP client.
 
 In `Trivial.Net` [namespace](./net) of `Trivial.dll` [library](./core).
 
-### HTTP client extensions
+## HTTP client extensions
 
 Now you can write to a specific file or serialize as a specific type directly from a `System.Net.Http.HttpContent` by following extension method now.
 
@@ -13,7 +13,7 @@ Now you can write to a specific file or serialize as a specific type directly fr
 - `SerializeXmlAsync` Serialize as a specific type by XML.
 - `SerializeAsync` Serialize as a specific type by a given serializer.
 
-### JSON HTTP client
+## JSON HTTP client
 
 Lots of web response body is based on JSON format so we provide an easy way to deserialize them. You can initialize an instance of `JsonHttpClient` class with a type of response model. Following is an example.
 
