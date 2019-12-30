@@ -24,11 +24,13 @@ And you can write to an instance of `System.Text.Json.Utf8JsonWriter` by `WriteT
 
 Includes a lot of useful JSON converters so that you can use `System.Text.Json.Serialization.JsonConvertAttribute` attribute to use for member properties of the model.
 
-- `JsonJavaScriptTicksConverter`, and its nullable value conveters and fallback converters, to convert `DateTime` or `DateTime?` from and to JavaScript ticks number in JSON.
-- `JsonUnixTimestampConverter`, and its nullable value conveters and fallback converters, to convert `DateTime` or `DateTime?` from and to Unix timestamp number in JSON.
-- `JsonNumberConverter` and `JsonNumberConverter.NumberStringConverter`, to read number string in JSON.
-- `JsonStringListConverter` and its character separated converted (such as `JsonStringListConverter.WhiteSpaceSeparatedConverter`), to convert a string list in a string.
-- `JsonObjectConverter`, to convert `JsonObject` and `JsonArray`.
+| Converters | .NET types | JSON value type |
+| ----------------- | ---------- | ---------- |
+| `JsonJavaScriptTicksConverter`, and its nullable value conveters and fallback converters | `DateTime` or `DateTime?` | JavaScript ticks number |
+| `JsonUnixTimestampConverter`, and its nullable value conveters and fallback converters | `DateTime` or `DateTime?` | Unix timestamp number |
+| `JsonNumberConverter` and `JsonNumberConverter.NumberStringConverter` | `Int32` or other number type | `number` or `string` |
+| `JsonStringListConverter` and its character separated converters (such as `JsonStringListConverter.WhiteSpaceSeparatedConverter`) | class of IEnumerable<string> | `string` or `string[]` |
+| `JsonObjectConverter` | `JsonObject` or `JsonArray` | `object` or `array` |
 
 For example.
 
