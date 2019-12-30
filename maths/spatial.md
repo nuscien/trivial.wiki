@@ -2,7 +2,7 @@
 
 This library contains a lot of models for spatial.
 
-In `Trivial.Maths` namespace of `Trivial.dll` [library](./core).
+In `Trivial.Maths` [namespace](./maths) of `Trivial.dll` [library](./core).
 
 ## Angle and polar point
 
