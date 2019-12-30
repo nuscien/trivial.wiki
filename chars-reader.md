@@ -2,7 +2,7 @@
 
 A text reader to read character collection or stream collection.
 
-In `Trivial.Data` namespace of `Trivial.dll` [library](./core).
+In `Trivial.IO` [namespace](./io) of `Trivial.dll` [library](./core).
 
 ## Characters reader
 
@@ -23,4 +23,4 @@ while (true)
 }
 ```
 
-And you can call the static methods to get characters (`ReadChars`) or lines (`ReadLines`) from the stream collection directly.
+And you can call the static method `ReadChars` to get characters or static method `ReadLines` to get lines from the stream collection directly.
