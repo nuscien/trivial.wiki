@@ -8,8 +8,8 @@
 
 [Trivial.Net](./net)
 
-- [Http Uri and query](./net)
-- [Http client (JSON + ext)](./net)
+- [Http Uri and query](./uri)
+- [Http client (JSON + ext)](./http-client)
 
 [Trivial.Security](./security)
 
