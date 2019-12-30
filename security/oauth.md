@@ -42,25 +42,31 @@ You can create a JSON web token to get an authorization header in HTTP request b
 var sign = HashSignatureProvider.CreateHS512("a secret string");
 
 // Create a payload.
-// So you need a class as the JWT payload.
-// You can also inherit from JsonWebTokenPayload class if you need which contains some useful fields.
-// Suppose we have a class Model here to use.
-var model = new Model();
+// Supports any type. So you can define your customized model class to use.
+// Or even use Trivial.Text.JsonObject or Newtonsoft.Json.Linq.JObject class.
+var model = new JsonWebTokenPayload
+{
+    Id = Guid.NewGuid().ToString("n"),
+    Issuer = "example"
+};
 
 // Create a JWT instance.
-var jwt = new JsonWebToken<Model>(new Model(), sign);
+var jwt = new JsonWebToken<JsonWebTokenPayload>(model, sign);
 
 // Get the JWT string encoded.
 var jwtStr = jwt.ToEncodedString();
 
-// Get authenticiation header value.
+// Or get authenticiation header value.
 var header = jwt.ToAuthenticationHeaderValue();
-
-// Parse.
-var jwtSame = JsonWebToken<Model>.Parse(jwtStr, sign); // jwtSame.ToEncodedString() == jwtStr
 ```
 
-And you can also parse a JWT string by following way.
+You can parse a JWT string as following way.
+
+```csharp
+var jwtSame = JsonWebToken<JsonWebTokenPayload>.Parse(jwtStr, sign); // jwtSame.ToEncodedString() == jwtStr
+```
+
+Or use a parser to get details before sign validation.
 
 ```csharp
 var parser = new JsonWebToken<Model>.Parser(jwtStr);
