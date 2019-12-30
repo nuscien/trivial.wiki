@@ -15,10 +15,10 @@ var isPrime2 = Arithmetic.IsPrime(257); // true
 var isPrime3 = await Arithmetic.IsPrimeAsync(2305843009213693951); // true
 
 // Get the prime number after the given number.
-var nextPrime = Arithmetic.NextPrimeAsync(524287); // 524341
+var nextPrime = await Arithmetic.NextPrimeAsync(524287); // 524341
 
 // Get the prime number before the given number.
-var prevPrime = Arithmetic.NextPrimeAsync(524287); // 524269
+var prevPrime = await Arithmetic.NextPrimeAsync(524287); // 524269
 ```
 
 ## Factorial
