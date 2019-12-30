@@ -4,7 +4,7 @@ You can access the parts of HTTP URI directly and convert from/to `Uri`.
 
 In `Trivial.Net` [namespace](./net) of `Trivial.dll` [library](./core).
 
-### Uri
+## Uri
 
 You can create an HTTP URI instance by `HttpUri` to set the properties and convert from/to URI object.
 
@@ -23,6 +23,6 @@ var httpUri = HttpUri.Parse(url);
 // (HttpUri)(new Uri(url)) == httpUri
 ```
 
-### Query
+## Query
 
 For accessing query, you can use the `QueryData` class.
