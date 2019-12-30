@@ -24,13 +24,42 @@ And you can write to an instance of `System.Text.Json.Utf8JsonWriter` by `WriteT
 
 Includes a lot of useful JSON converters so that you can use `System.Text.Json.Serialization.JsonConvertAttribute` attribute to use for member properties of the model.
 
-| Converters | .NET types | JSON value type |
-| ----------------- | ---------- | ---------- |
-| `JsonJavaScriptTicksConverter`, and its nullable value conveters and fallback converters | `DateTime` or `DateTime?` | JavaScript ticks number |
-| `JsonUnixTimestampConverter`, and its nullable value conveters and fallback converters | `DateTime` or `DateTime?` | Unix timestamp number |
-| `JsonNumberConverter` and `JsonNumberConverter.NumberStringConverter` | `Int32` or other number type | `number` or `string` |
-| `JsonStringListConverter` and its character separated converters (such as `JsonStringListConverter.WhiteSpaceSeparatedConverter`) | class of IEnumerable<string> | `string` or `string[]` |
-| `JsonObjectConverter` | `JsonObject` or `JsonArray` | `object` or `array` |
+Following are date time related.
+
+| Converter | .NET type | JSON value kind (serialize/deserialize) | Additional JSON value kind (deserialize only) | Nullable |
+| ----------------- | ---------- | ---------- | ---------- | --- |
+| `JsonJavaScriptTicksConverter` | `DateTime` | JavaScript ticks `number` | Date JSON `string` | × |
+| `JsonJavaScriptTicksConverter.NullableConverter` | `DateTime?` | JavaScript ticks `number` | Date JSON `string` | √ |
+| `JsonJavaScriptTicksConverter.FallbackConverter` | `DateTime` | Date JSON `string` |JavaScript ticks `number` | × |
+| `JsonJavaScriptTicksConverter.FallbackNullableConverter` | `DateTime?` | Date JSON `string` |JavaScript ticks `number` | √ |
+| `JsonUnixTimestampConverter` | `DateTime` | Unix timestamp `number` | Date JSON `string` | × |
+| `JsonUnixTimestampConverter.NullableConverter` | `DateTime?` | Unix timestamp `number` | Date JSON `string` | √ |
+| `JsonUnixTimestampConverter.FallbackConverter` | `DateTime` | Date JSON `string` | Unix timestamp `number` | × |
+| `JsonUnixTimestampConverter.FallbackNullableConverter` | `DateTime?` | Date JSON `string` | Unix timestamp `number` | √ |
+
+Following are number related.
+
+| Converter | .NET type | JSON value kind (serialize/deserialize) | Additional JSON value kind (deserialize only) | Nullable |
+| ----------------- | ---------- | ---------- | ---------- | --- |
+| `JsonNumberConverter` | number types | `number` | number `string` | √ |
+| `JsonNumberConverter.NumberStringConverter` | number types | number `string` | `number` | √ |
+| `JsonNumberConverter.StrictConverter` | number types | `number` | number `string` | × |
+
+Following are string collection related.
+
+| Converter | .NET type | JSON value kind | Nullable |
+| ----------------- | ---------- | ---------- | --- |
+| `JsonStringListConverter` | common class of `IEnumerable<string>` | `string` or `string[]` | √ |
+| `JsonStringListConverter.WhiteSpaceSeparatedConverter` | common class of `IEnumerable<string>` | `string` or `string[]` | √ |
+| `JsonStringListConverter.CommaSeparatedConverter` | common class of `IEnumerable<string>` | `string` or `string[]` | √ |
+| `JsonStringListConverter.SemicolonSeparatedConverter` | common class of `IEnumerable<string>` | `string` or `string[]` | √ |
+| `JsonStringListConverter.VerticalBarSeparatedConverter` | common class of `IEnumerable<string>` | `string` or `string[]` | √ |
+
+Following are others.
+
+| Converter | .NET type | JSON value kind | Nullable |
+| ----------------- | ---------- | ---------- | --- |
+| `JsonObjectConverter` | `JsonObject` or `JsonArray` | `object` or `array` | √ |
 
 For example.
 
@@ -57,7 +86,7 @@ Now you can deserialize following JSON.
     "creation": 1577628663614,
     "properties": {
         "items": [ 5, 6, 7, "a", "b", "c" ]
-        "bool": true
+        "b": true
     }
 }
 ```
