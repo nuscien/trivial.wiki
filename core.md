@@ -1,6 +1,7 @@
 # Trivial
 
 [![NuGet package](https://img.shields.io/nuget/dt/Trivial)](https://www.nuget.org/packages/Trivial)
+[![MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/nuscien/trivial/blob/master/LICENSE)
 
 This library includes utilities and services for tasks, security, JSON, etc.
 
