@@ -24,6 +24,6 @@ Or you can also clone the repository to build and add the reference to your proj
 - [Security and authentication](./security)
 - [Data](./data)
 - [File and stream](./io)
-- [Maths and numbers](./maths)
+- [Maths and numerals](./maths)
 - [Reflection](./reflection)
 - [Geography](./geo)
