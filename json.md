@@ -1,8 +1,8 @@
 # JSON
 
-CSV accessing.
+Includes writable JSON DOM and lots of commonly used JSON converters.
 
-In `Trivial.Text` namespace of `Trivial.dll` [library](./core).
+In `Trivial.Text` [namespace](./text) of `Trivial.dll` [library](./core).
 
 > Version 3.0 and above only.
 
