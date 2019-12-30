@@ -2,7 +2,7 @@
 
 OAuth 2.0 supports.
 
-In `Trivial.Security` namespace of `Trivial.dll` [library](./core).
+In `Trivial.Security` [namespace](./security) of `Trivial.dll` [library](./core).
 
 ## Authentication
 
@@ -23,14 +23,14 @@ var oauth = new OAuthClient(
     "notify.windows.com");
 
 // Get access token.
-await oauth.ResolveTokenAsync(new ClientTokenRequestBody());
+var token = await oauth.ResolveTokenAsync(new ClientTokenRequestBody());
 
 // Then you can create the JSON HTTP web client when you need,
-// And it will set the access token into the authorization header.
+// And it will set the access token and its type into the authorization header of HTTP request.
 var httpClient = oauth.Create<ResponseBody>();
 
-// And, of course, you can get the access token by following property.
-var token = oauth.Token;
+// And, of course, you can get the access token cache by following property.
+token = oauth.Token;
 ```
 
 ## JWT
@@ -56,7 +56,7 @@ var jwt = new JsonWebToken<JsonWebTokenPayload>(model, sign);
 // Get the JWT string encoded.
 var jwtStr = jwt.ToEncodedString();
 
-// Or get authenticiation header value.
+// Or get authenticiation header value for HttpClient class using.
 var header = jwt.ToAuthenticationHeaderValue();
 ```
 
@@ -94,4 +94,20 @@ Following are the signature providers. You can call one of these function and pa
 
 You can also initialize a new instance of the `KeyedSignatureProvider` class for your own signature provider.
 
-See [JWT.IO](https://jwt.io/) to test JWT or get details about it.
+See [JWT.IO](https://jwt.io/) to test JWT or get details.
+
+## Token request route
+
+For server side, you can use or inherit class `TokenRequestRoute<T>` to parse and process the token info request.
+
+```csharp
+var route = new TokenRequestRoute<UserInfo>();
+PasswordTokenRequestBody.Register(route, async req =>
+{
+    return await UserManager.LoginByPasswordAsync(req.UserName, req.Password);
+});
+RefreshTokenRequestBody.Register(route, async req =>
+{
+    return await UserManager.LoginByRefreshTokenAsync(req.RefreshToken);
+});
+```
