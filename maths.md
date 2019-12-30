@@ -2,7 +2,7 @@
 
 In `Trivial.Maths` namespace of `Trivial.dll` [library](./core).
 
-- [Arithemtic](./arithemtic)
-- [Numerals](./numbers)
+- [Arithmetic](./arithmetic)
+- [Numerals and positional notation](./numerals)
 - [Spatial](./spatial)
 - [Set](./set)
