@@ -15,7 +15,7 @@ Now you can write to a specific file or serialize as a specific type directly fr
 
 ### JSON HTTP client
 
-Lots of web response body is based on JSON format so we provide an easy way to deserialize them.
+Lots of web response body is based on JSON format so we provide an easy way to deserialize them. You can initialize an instance of `JsonHttpClient` class with a type of response model. Following is an example.
 
 ```csharp
 // Suppose you have a class NameAndDescription with properties Name and Description.
@@ -26,7 +26,13 @@ var packageInfo = await webClient.SendAsync(HttpMethod.Get, url);
 // packageInfo.Name == "datasense"
 ```
 
-You can also deserialize a `Newtonsoft.Json.Linq.JObject`, `Newtonsoft.Json.Linq.JArray`, `System.Text.Json.JsonDocument`, `Trivial.Text.JsonObject` or `Trivial.Text.JsonArray` object.
+And you can also deserialize following types for JSON values accessing directly.
+
+- `System.Text.Json.JsonDocument`
+- `Newtonsoft.Json.Linq.JObject`
+- `Newtonsoft.Json.Linq.JArray`
+- `Trivial.Text.JsonObject`
+- `Trivial.Text.JsonArray`
 
 ```csharp
 // Suppose you have a class NameAndDescription with properties Name and Description.
