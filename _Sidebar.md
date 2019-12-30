@@ -43,8 +43,8 @@
 
 [Trivial.Maths](./maths)
 
-- [Arithemtic](./arithemtic)
-- [Numbers](./numbers)
+- [Arithmetic](./arithmetic)
+- [Numerals](./numerals)
 - [Spatial](./spatial)
 - [Set](./set)
 
