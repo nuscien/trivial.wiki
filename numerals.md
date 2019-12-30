@@ -1,6 +1,6 @@
-# Numbers
+# Numerals
 
-The number symbols and strings.
+The numerals, mathematics symbols and number utilities.
 
 In `Trivial.Maths` namespace of `Trivial.dll` [library](./core).
 
