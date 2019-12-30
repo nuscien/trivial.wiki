@@ -101,6 +101,7 @@ See [JWT.IO](https://jwt.io/) to test JWT or get details.
 For server side, you can use or inherit class `TokenRequestRoute<T>` to parse and process the token info request.
 
 ```csharp
+// Create a route and register the handlers.
 var route = new TokenRequestRoute<UserInfo>();
 PasswordTokenRequestBody.Register(route, async req =>
 {
@@ -110,4 +111,7 @@ RefreshTokenRequestBody.Register(route, async req =>
 {
     return await UserManager.LoginByRefreshTokenAsync(req.RefreshToken);
 });
+
+// Then you can handle following login request.
+var resp = await route.SignInAsync(tokenReq);
 ```
