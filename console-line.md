@@ -4,9 +4,11 @@ A console component to let user write text.
 
 In `Trivial.Console` namespace of `Trivial.dll` [library](./console).
 
-## Console line
+## Console line component
 
-You can write a specified string value to the standard output stream and then change it. Following is a sample.
+We provide a line component for the standard output stream that you can write a string which you can update before the line terminator.
+You can also read the password into a `SecureString` with the text mask.
+Following is a sample.
 
 ```csharp
 var Main(string[] args)
