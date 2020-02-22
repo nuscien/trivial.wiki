@@ -6,8 +6,7 @@ In `Trivial.Console` namespace of `Trivial.dll` [library](./console).
 
 ## Console line component
 
-We provide a line component for the standard output stream that you can write a string which you can update before the line terminator.
-Following is a sample.
+We provide a line component for the standard output stream that you can write a string which you can update before the line terminator. Following is a sample.
 
 ```csharp
 var Main(string[] args)
@@ -60,6 +59,8 @@ var Main(string[] args)
     line.Write("Type password: ");
     var password = line.ReadPassword('*', ConsoleColor.Yellow);
     line.WriteLine();
+
+    // Write a secure string to the standard output stream.
     line.Write("Your password is ");
     line.Write(ConsoleColor.Magenta, password);
     line.WriteLine('.');
