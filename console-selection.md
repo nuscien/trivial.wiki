@@ -6,7 +6,7 @@ In `Trivial.Console` namespace of `Trivial.Console.dll` [library](./console).
 
 ## Console selection component
 
-You can output a beautiful list or table with customized style to the standard output stream so that user just need press the arrow buttons and `ENTER` in keyboard to select.
+You can output a beautiful list or table with customized style to the standard output stream so that user just need press the arrow keys and `ENTER` in keyboard to select.
 
 ```csharp
 var Main(string[] args)
