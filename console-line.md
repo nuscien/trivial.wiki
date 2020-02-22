@@ -7,7 +7,6 @@ In `Trivial.Console` namespace of `Trivial.dll` [library](./console).
 ## Console line component
 
 We provide a line component for the standard output stream that you can write a string which you can update before the line terminator.
-You can also read the password into a `SecureString` with the text mask.
 Following is a sample.
 
 ```csharp
@@ -47,5 +46,22 @@ var Main(string[] args)
     line.Write(" Hello?");
     line.AutoFlush = true;
     line.End();
+}
+```
+
+And you can also read the password into a `SecureString` with the optional text mask.
+
+```csharp
+var Main(string[] args)
+{
+    var line = new Line();
+
+    // Read password.
+    line.Write("Type password: ");
+    var password = line.ReadPassword('*', ConsoleColor.Yellow);
+    line.WriteLine();
+    line.Write("Your password is ");
+    line.Write(ConsoleColor.Magenta, password);
+    line.WriteLine('.');
 }
 ```
