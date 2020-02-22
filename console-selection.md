@@ -1,10 +1,10 @@
-# Selection
+# Console selection
 
 A console component to let user select an item in a specific list.
 
 In `Trivial.Console` namespace of `Trivial.dll` [library](./console).
 
-## Selection Component
+## Console selection component
 
 You can output a beautiful list to console so that user just need press the arrow buttons in keyboard to select.
 The one selected will be highlighted as the style defined by you.
