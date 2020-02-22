@@ -6,7 +6,9 @@ In `Trivial.Console` namespace of `Trivial.dll` [library](./console).
 
 ## Selection
 
-You can output a list to console and let user select one just by arrow in keyboard.
+You can output a beautiful list to console so that user just need press the arrow buttons in keyboard to select.
+The one selected will be highlighted as the style defined by you.
+Then press `ENTER` to select to continue the rest business logic.
 
 ```csharp
 var Main(string[] args)
