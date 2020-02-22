@@ -6,4 +6,4 @@ In `Trivial.Security` namespace of `Trivial.dll` [library](./core).
 - [RSA](./rsa)
 - [Hash](./hash)
 - [Symmetric](./symmetric)
-- [Secure string](./securitystring)
+- [Secure string](./secure-string)
