@@ -2,7 +2,7 @@
 
 A console component to let user write text.
 
-In `Trivial.Console` namespace of `Trivial.dll` [library](./console).
+In `Trivial.Console` namespace of `Trivial.Console.dll` [library](./console).
 
 ## Console line component
 
@@ -67,4 +67,4 @@ var Main(string[] args)
 }
 ```
 
-Tips: You can use the [secure string extensions](./secure-string#secure-string-extensions) to convert the `SecureString` from/to `String`.
+Tips: You can use the [secure string extensions](./secure-string#secure-string-extensions) (`Trivial.Security.SecureStringExtensions` in `Trivial.dll` library) to convert the `SecureString` from/to `String`.
