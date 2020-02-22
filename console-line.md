@@ -66,3 +66,5 @@ var Main(string[] args)
     line.WriteLine('.');
 }
 ```
+
+Tips: You can use the [secure string extensions](./secure-string#secure-string-extensions) to convert the `SecureString` from/to `String`.
