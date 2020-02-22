@@ -6,7 +6,7 @@ In `Trivial.Console` namespace of `Trivial.dll` [library](./console).
 
 ## Arguments
 
-You can parse a string array arguments or a string arguments to a readable object by programming.
+The command arguments is an array of string. You can parse it to a program readable object with structured information.
 
 ```csharp
 void Main(string[] args)
@@ -40,7 +40,7 @@ abcdefg hijklmn
 If your application contains a set of functionality, you may need verbs to help you to build a more flexible console application. Each verb can has its own business logic. The arguments will be filled into the property with attribute `ArgumentAttribute`.
 
 ```csharp
-class FirstVerb: Verb
+class FirstVerb : Verb
 {
     [Argument("name")]
     public string Name { get; set; }
@@ -61,7 +61,7 @@ class FirstVerb: Verb
 And you can also define a verb handler with async process method.
 
 ```csharp
-class SecondVerb: AsyncVerb
+class SecondVerb : AsyncVerb
 {
     public override string Description => "Test 2";
 
