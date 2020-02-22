@@ -17,7 +17,7 @@
 - [RSA parameters](./rsa)
 - [Hash](./hash)
 - [Symmetric](./symmetric)
-- [Secure string](./securitystring)
+- [Secure string](./secure-string)
 
 [Trivial.Data](./data)
 
