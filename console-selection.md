@@ -1,14 +1,12 @@
 # Console selection
 
-A console component to let user select an item in a specific list.
+A console component to let user select an item in a specific list by keyboard.
 
-In `Trivial.Console` namespace of `Trivial.dll` [library](./console).
+In `Trivial.Console` namespace of `Trivial.Console.dll` [library](./console).
 
 ## Console selection component
 
-You can output a beautiful list to console so that user just need press the arrow buttons in keyboard to select.
-The one selected will be highlighted as the style defined by you.
-Then press `ENTER` to select to continue the rest business logic.
+You can output a beautiful list or table with customized style to the standard output stream so that user just need press the arrow buttons and `ENTER` in keyboard to select.
 
 ```csharp
 var Main(string[] args)
