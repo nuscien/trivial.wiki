@@ -7,7 +7,7 @@ The useful utilities for console application. You can use the library free for y
 
 ## Import
 
-This library is based on .NET Standard 2.0.
+This library targets .NET Standard 2.0.
 
 You can install the package from [NuGet](https://www.nuget.org/packages/Trivial.Console) to your project by following way.
 
