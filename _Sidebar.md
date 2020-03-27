@@ -58,6 +58,7 @@
 - [Console arguments](./console-args)
 - [Console line](./console-line)
 - [Selection](./console-selection)
+- [Progress](./console-progress)
 
 ## Libraries
 
