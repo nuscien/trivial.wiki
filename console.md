@@ -30,3 +30,4 @@ using Trivial.Console;
 - [Arguments](./console-arguments) An instance provided a way to access values from the arguments and dispatch the command verbs.
 - [Line](./console-line) You can write a temporary line to the standard output stream and update it later when need before the line terminator.
 - [Selection](./console-selection) You can write a selection to the standard output stream so that use can use arrow key and other keys to select the item.
+- [Progress](./console-progress) You can write a progress bar to the standard output stream to show a status value update.
