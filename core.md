@@ -15,7 +15,7 @@ You can install the package from [NuGet](https://www.nuget.org/packages/Trivial)
 PM > Install-Package Trivial
 ```
 
-Or you can also clone the repository to build and add the reference to your project.
+Or you can also clone the repository to build and add as a reference to your project.
 
 # Features
 
