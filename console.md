@@ -7,7 +7,7 @@ The useful utilities for console application. You can use the library free for y
 
 ## Import
 
-This library targets .NET Standard 2.0.
+This library targets .NET 5.0, .NET Core 3.1 and .NET Standard 2.0.
 
 You can install the package from [NuGet](https://www.nuget.org/packages/Trivial.Console) to your project by following way.
 
@@ -15,7 +15,7 @@ You can install the package from [NuGet](https://www.nuget.org/packages/Trivial.
 PM > Install-Package Trivial.Console
 ```
 
-Or you can also clone the repository to build and add the reference to your project.
+Or you can also clone the repository to build and add as a reference to your project.
 
 ## Namespace
 
