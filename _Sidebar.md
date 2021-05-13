@@ -64,3 +64,4 @@
 
 - [Trivial](./core)
 - [Trivial.Console](./console)
+- [Trivial.Chemistry](./chemistry)
