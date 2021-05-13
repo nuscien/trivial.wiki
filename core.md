@@ -7,7 +7,7 @@ This library includes utilities and services for tasks, security, JSON, etc.
 
 ## Import
 
-This library targets .NET 5.0, .NET Core 3.1 and .NET Standard 2.0.
+This library targets .NET 6, .NET 5, .NET Core 3.1, .NET Framework 4.8 and .NET Standard 2.0.
 
 You can install the package from [NuGet](https://www.nuget.org/packages/Trivial) to your project by following way.
 
