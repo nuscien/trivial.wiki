@@ -4,6 +4,7 @@ Trivial libraries contain a lot of utilities, models and components, which are t
 
 - [Trivial](./core)
 - [Trivial.Console](./console)
+- [Trivial.Chemistry](./chemistry)
 
 You can click or tap the links in the right/bottom menu side to get details.
 
