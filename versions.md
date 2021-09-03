@@ -1,6 +1,4 @@
-# Supported Versions
-
-## Trivial
+# Trivial
 
 [![Trivial NuGet package](https://img.shields.io/nuget/v/Trivial.svg)](https://www.nuget.org/packages/Trivial)
 
@@ -8,20 +6,20 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 3.7 | Current stable | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.6.1; .NET Framework 4.8 |
+| 3.7 | Current stable | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### Preview
 
 | Version | Requirement (Target) |
 | ------- | ----------------- |
-| 4.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.6.1; .NET Framework 4.8 |
-| 3.8 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.6.1; .NET Framework 4.8 |
+| 4.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 3.8 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 3.7 | 3.8 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.6.1; .NET Framework 4.8 |
+| 3.7 | 3.8 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 3.6 | 3.8 | .NET 5; .NET Core 3.1; .NET Standard 2.0; |
 | 3.4 - 3.5 | 3.8 | .NET Core 3.1; .NET Standard 2.0; |
 | 3.0 - 3.3 | 3.8 | .NET Core 3.1 |
@@ -29,7 +27,7 @@
 | 1.0 - 1.2 | 4.0 | .NET Standard 2.0 |
 | 0.x | 4.0 | .NET Standard 2.0 |
 
-## Trivial.Console
+# Trivial.Console
 
 [![Trivial.Console NuGet package](https://img.shields.io/nuget/v/Trivial.Console.svg)](https://www.nuget.org/packages/Trivial.Console)
 
@@ -37,13 +35,13 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 3.7 | Current stable | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.6.1; .NET Framework 4.8 |
+| 3.7 | Current stable | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 3.7 | 3.8 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.6.1; .NET Framework 4.8 |
+| 3.7 | 3.8 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 3.6 | 3.8 | .NET 5; .NET Core 3.1; .NET Standard 2.0; |
 | 3.4 - 3.5 | 3.8 | .NET Core 3.1; .NET Standard 2.0; |
 | 3.0 - 3.3 | 3.8 | .NET Core 3.1 |
@@ -51,7 +49,7 @@
 | 1.0 - 1.2 | 3.8 | .NET Standard 2.0 |
 | 0.x | 3.8 | .NET Standard 2.0 |
 
-## Trivial.Chemistry
+# Trivial.Chemistry
 
 [![Trivial.Chemistry NuGet package](https://img.shields.io/nuget/v/Trivial.Chemistry.svg)](https://www.nuget.org/packages/Trivial.Chemistry)
 
@@ -59,25 +57,57 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 2.4 | Current stable | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.6.1; .NET Framework 4.8 |
+| 2.4 | Current stable | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### Preview
 
 | Version | Requirement (Target) |
 | ------- | ----------------- |
-| 4.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.6.1; .NET Framework 4.8 |
+| 4.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 3.9 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 3.0 | 4.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.6.1; .NET Framework 4.8 |
-| 2.0 - 2.4 | 4.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.6.1; .NET Framework 4.8 |
-| 1.0 | 4.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.6.1; .NET Framework 4.8 |
+| 3.0 | 4.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 2.0 - 2.4 | 4.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 1.0 | 4.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+
+# Trivial.Mime
+
+[![Trivial.Mime NuGet package](https://img.shields.io/nuget/v/Trivial.Mime.svg)](https://www.nuget.org/packages/Trivial.Mime)
+
+### Preview
+
+| Version | Requirement (Target) |
+| ------- | ----------------- |
+| 4.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+
+### End of service
+
+| Versions | Suggested Alternatives | Requirement (Target) |
+| --------- | ----------------- | ----------------- |
+| 1.0 | 4.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+
+# Trivial.Web
+
+[![Trivial.Web NuGet package](https://img.shields.io/nuget/v/Trivial.Web.svg)](https://www.nuget.org/packages/Trivial.Web)
+
+### Preview
+
+| Version | Requirement (Target) |
+| ------- | ----------------- |
+| 4.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+
+### End of service
+
+| Versions | Suggested Alternatives | Requirement (Target) |
+| --------- | ----------------- | ----------------- |
+| 1.0 | 4.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ---
 
 See also
 
 - [Releases](https://github.com/nuscien/trivial/releases)
-
