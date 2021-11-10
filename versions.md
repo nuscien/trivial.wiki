@@ -7,7 +7,7 @@
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
 | 4.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 3.8 | Current stable | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 3.8 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### Preview
 
@@ -37,7 +37,7 @@
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
 | 4.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 3.8 | Current stable | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 3.8 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
