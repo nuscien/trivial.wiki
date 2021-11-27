@@ -6,14 +6,15 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 4.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 3.8 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 5.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 4.0 | Maintenance | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 3.8 | Maintenance | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### Preview
 
 | Version | Requirement (Target) |
 | ------- | ----------------- |
-| 5.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 5.1 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 3.9 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
@@ -36,8 +37,9 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 4.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 3.8 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 5.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 4.0 | Maintenance | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 3.8 | Maintenance | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
@@ -49,7 +51,7 @@
 | 3.0 - 3.3 | 3.9 | .NET Core 3.1 |
 | 2.0 - 2.2 | 3.9 | .NET Standard 2.0 |
 | 1.0 - 1.2 | 3.9 | .NET Standard 2.0 |
-| 0.x | 3.9 | .NET Standard 2.0 |
+| 0.x | 5.0 | .NET Standard 2.0 |
 
 # Trivial.Chemistry
 
@@ -59,8 +61,8 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 4.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 3.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 5.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 3.0 | Maintenance | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### Preview
 
@@ -72,9 +74,10 @@
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 3.0 | 4.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 2.0 - 2.4 | 4.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 1.0 | 4.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 4.0 | 5.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 3.0 | 5.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 2.0 - 2.4 | 5.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 1.0 | 5.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 # Trivial.Mime
 
@@ -84,13 +87,14 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 4.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 5.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 1.0 | 4.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 4.0 | 5.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 1.0 | 5.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 # Trivial.Web
 
@@ -100,13 +104,14 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 4.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 5.0 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 1.0 | 4.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 4.0 | 5.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 1.0 | 5.0 | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ---
 
