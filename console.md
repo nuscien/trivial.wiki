@@ -3,7 +3,7 @@
 [![NuGet package](https://img.shields.io/nuget/dt/Trivial.Console)](https://www.nuget.org/packages/Trivial.Console)
 [![MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/nuscien/trivial/blob/master/LICENSE)
 
-The rich UX CLI controls for CLI.
+The rich UX CLI controls.
 
 ## Import
 
