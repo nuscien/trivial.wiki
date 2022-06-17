@@ -6,8 +6,7 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 6.1 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 3.9 | Maintenance | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.5 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
@@ -32,8 +31,7 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 6.1 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 3.9 | Maintenance | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.4 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
@@ -57,8 +55,7 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 6.1 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 3.9 | Maintenance | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.4 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
@@ -79,7 +76,7 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 6.1 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.4 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
@@ -95,7 +92,7 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 6.1 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.4 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
@@ -114,7 +111,7 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 6.1 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.4 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
 ### End of service
 
