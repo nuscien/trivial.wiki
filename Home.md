@@ -20,7 +20,7 @@ Trivial libraries contain a lot of utilities, models and components, which are t
 
 - [Trivial](https://www.nuget.org/packages/Trivial)
 - [Trivial.Chemistry](https://www.nuget.org/packages/Trivial.Chemistry)
-- [Trivial.Mime](https://www.nuget.org/packages/Trivial.Mime)
+- [Trivial.Messages](https://www.nuget.org/packages/Trivial.Messages)
 - [Trivial.Web](https://www.nuget.org/packages/Trivial.Web)
 - [Trivial.Console](https://www.nuget.org/packages/Trivial.Console)
 

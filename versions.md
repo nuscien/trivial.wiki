@@ -6,19 +6,26 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 5.2 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 3.9 | Maintenance | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 9.8 | Current stable | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 
 ### Preview
 
 | Version | Requirement (Target) |
 | ------- | ----------------- |
-| 6.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 10.0 | .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
 
 ### End of service
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
+| 9.8 - 9.9 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.0 - 9.7 | Latest | .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 8.0 | Latest | .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.2 | Latest | .NET 8; .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.1 | Latest | .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.0 | Latest | .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.6 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.0 - 6.5 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 5.0 - 5.2 | Latest | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 4.0 | Latest | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 3.7 - 3.9 | 3.9 / Latest | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
@@ -37,13 +44,20 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 5.2 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 3.9 | Maintenance | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 9.8 | Current stable | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 
 ### End of service
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
+| 9.8 - 9.9 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.0 - 9.7 | Latest | .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 8.0 | Latest | .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.2 | Latest | .NET 8; .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.1 | Latest | .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.0 | Latest | .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.6 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.0 - 6.5 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 5.0 - 5.2 | Latest | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 4.0 | Latest | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 3.7 - 3.9 | 3.9 / Latest | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
@@ -62,39 +76,69 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 5.2 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 3.9 | Maintenance | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 9.8 | Current stable | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 
 ### Preview
 
 | Version | Requirement (Target) |
 | ------- | ----------------- |
-| 6.0 | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 10.0 | .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
 
 ### End of service
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
+| 9.8 - 9.9 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.0 - 9.7 | Latest | .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 8.0 | Latest | .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.2 | Latest | .NET 8; .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.1 | Latest | .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.0 | Latest | .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.6 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.0 - 6.5 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 5.0 - 5.2 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 4.0 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 3.0 - 3.9 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 2.0 - 2.4 | Latest | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 1.0 | Latest | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 
-# Trivial.Mime
+# Trivial.Messages
 
-[![Trivial.Mime NuGet package](https://img.shields.io/nuget/v/Trivial.Mime.svg)](https://www.nuget.org/packages/Trivial.Mime)
+[![Trivial.Messages NuGet package](https://img.shields.io/nuget/v/Trivial.Messages.svg)](https://www.nuget.org/packages/Trivial.Messages)
+
+### Preview
+
+| Version | Requirement (Target) |
+| ------- | ----------------- |
+| 10.0 | .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
 
 ### Supported
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 5.2 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 9.8 | Current stable | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 
 ### End of service
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
+| 9.8 - 9.9 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.0 - 9.7 | Latest | .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 8.0 | Latest | .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.2 | Latest | .NET 8; .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.1 | Latest | .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.0 | Latest | .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.1 |
+
+__Legacy `Trivial.Mime` library__
+
+| Versions | Suggested Alternatives | Requirement (Target) |
+| --------- | ----------------- | ----------------- |
+| 8.0 | Latest | .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.2 | Latest | .NET 8; .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.1 | Latest | .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 7.0 | Latest | .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.6 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 6.0 - 6.5 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 5.0 - 5.2 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 4.0 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
 | 1.0 | Latest | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
@@ -107,15 +151,23 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 5.2 | Current stable | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 9.8 | Current stable | .NET 10; .NET 9; .NET 8; .NET 6 |
 
 ### End of service
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 5.0 - 5.2 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 4.0 | Latest | .NET 6; .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
-| 1.0 | Latest | .NET 5; .NET Core 3.1; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.1 |
+| 9.8 - 9.9 | Latest | .NET 10; .NET 9; .NET 8 |
+| 9.0 - 9.7 | Latest | .NET 9; .NET 8; .NET 6 |
+| 8.0 | Latest | .NET 8; .NET 6 |
+| 7.2 | Latest | .NET 8; .NET 7; .NET 6 |
+| 7.1 | Latest | .NET 7; .NET 6 |
+| 7.0 | Latest | .NET 7; .NET 6 |
+| 6.6 | Latest | .NET 6; .NET 5; .NET Core 3.1 |
+| 6.0 - 6.5 | Latest | .NET 6; .NET 5; .NET Core 3.1 |
+| 5.0 - 5.2 | Latest | .NET 6; .NET 5; .NET Core 3.1 |
+| 4.0 | Latest | .NET 6; .NET 5; .NET Core 3.1 |
+| 1.0 | Latest | .NET 5; .NET Core 3.1 |
 
 ---
 
