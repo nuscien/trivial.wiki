@@ -6,7 +6,7 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 11.0 | Current stable | .NET 11; .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
+| 10.0 | Current stable | .NET 11; .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
 
 ### Preview
 
@@ -45,7 +45,7 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 9.8 | Current stable | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 10.0 | Current stable | .NET 11; .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
 
 ### End of service
 
@@ -78,13 +78,13 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 9.8 | Current stable | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 10.0 | Current stable | .NET 11; .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
 
 ### Preview
 
 | Version | Requirement (Target) |
 | ------- | ----------------- |
-| 10.0 | .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
+| 11.0 | .NET 11; .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
 
 ### End of service
 
@@ -109,17 +109,17 @@
 
 [![Trivial.Messages NuGet package](https://img.shields.io/nuget/v/Trivial.Messages.svg)](https://www.nuget.org/packages/Trivial.Messages)
 
-### Preview
-
-| Version | Requirement (Target) |
-| ------- | ----------------- |
-| 10.0 | .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
-
 ### Supported
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 9.8 | Current stable | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 10.0 | .NET 11; .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
+
+### Preview
+
+| Version | Requirement (Target) |
+| ------- | ----------------- |
+| 11.0 | .NET 11; .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
 
 ### End of service
 
@@ -155,7 +155,7 @@ __Legacy `Trivial.Mime` library__
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 9.8 | Current stable | .NET 10; .NET 9; .NET 8; .NET 6 |
+| 10.0 | Current stable | .NET 11; .NET 10 |
 
 ### End of service
 
