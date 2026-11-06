@@ -6,19 +6,20 @@
 
 | Version | Status | Requirement (Target) |
 | ------- | ----------------- | ----------------- |
-| 9.8 | Current stable | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 11.0 | Current stable | .NET 11; .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
 
 ### Preview
 
 | Version | Requirement (Target) |
 | ------- | ----------------- |
-| 10.0 | .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
+| 11.0 | .NET 11; .NET 10; .NET Framework 4.8; .NET Framework 4.6.2 |
 
 ### End of service
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 9.8 - 9.9 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.9 | Latest | .NET 11; .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.8 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 9.0 - 9.7 | Latest | .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 8.0 | Latest | .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 7.2 | Latest | .NET 8; .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
@@ -50,7 +51,8 @@
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 9.8 - 9.9 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.9 | Latest | .NET 11; .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.8 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 9.0 - 9.7 | Latest | .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 8.0 | Latest | .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 7.2 | Latest | .NET 8; .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
@@ -88,7 +90,8 @@
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 9.8 - 9.9 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.9 | Latest | .NET 11; .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.8 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 9.0 - 9.7 | Latest | .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 8.0 | Latest | .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 7.2 | Latest | .NET 8; .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
@@ -122,7 +125,8 @@
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 9.8 - 9.9 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.9 | Latest | .NET 11; .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
+| 9.8 | Latest | .NET 10; .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 9.0 - 9.7 | Latest | .NET 9; .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 8.0 | Latest | .NET 8; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 7.2 | Latest | .NET 8; .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
@@ -157,7 +161,8 @@ __Legacy `Trivial.Mime` library__
 
 | Versions | Suggested Alternatives | Requirement (Target) |
 | --------- | ----------------- | ----------------- |
-| 9.8 - 9.9 | Latest | .NET 10; .NET 9; .NET 8 |
+| 9.9 | Latest | .NET 11; .NET 10; .NET 9; .NET 8 |
+| 9.8 | Latest | .NET 10; .NET 9; .NET 8 |
 | 9.0 - 9.7 | Latest | .NET 9; .NET 8; .NET 6 |
 | 8.0 | Latest | .NET 8; .NET 6 |
 | 7.2 | Latest | .NET 8; .NET 7; .NET 6 |
